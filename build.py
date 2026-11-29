@@ -234,6 +234,13 @@ def page(rel, title, desc, body, og=None, depth=0, kind="website", head=""):
 
 def share_btn(): return '<button class="share" data-share>Share link</button>'
 
+def own_excerpt(p, n=160):
+    """First words of the paper's own text (its abstract or opening), never the AI summary."""
+    t = re.sub(r"[*_#>`]", "", p.get("body", ""))
+    t = re.sub(r"^\s*(Abstract\s*:?|Introduction)\s*", "", t.strip(), flags=re.I)
+    t = re.sub(r"\s+", " ", t).strip()
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + "…"
+
 STRANDS = [("legitimacy", "Legitimacy & authority"), ("norway", "Norway in the world"), ("mind", "Freedom & the mind")]
 def paper_item(p, up="", show_course=True):
     sub = f'<span class="sub">{E(p["subtitle"])}</span>' if p.get("subtitle") else ""
@@ -405,7 +412,6 @@ for p in papers:
     body = f'''<article class="paper">
 <p class="kicker">{E(c.get("title",""))} · Leiden University · {nice_date(p.get("date"))}</p>
 <h1>{E(p["title"])}</h1>{f'<p class="subtitle">{E(p["subtitle"])}</p>' if p.get("subtitle") else ""}
-<p class="lead">{E(p.get("summary",""))}</p>
 <div class="bar"><span>{p.get("words",0):,} words · {p["minutes"]} min read</span><span class="actions">{share_btn()}{"" if PREVIEW else "<button data-print>Save as PDF</button>"}</span></div>
 {listen}
 <div class="prose">{render_paper(p["body"])}</div>
@@ -417,7 +423,7 @@ for p in papers:
            + (f'<meta name="citation_publication_date" content="{d}">' if d else "")
            + '<meta name="citation_technical_report_institution" content="Leiden University"><meta name="citation_language" content="en">'
            + (f'<meta name="citation_abstract_html_url" content="{BASE}/papers/{p["slug"]}/">' if BASE else ""))
-    page(rel, p["title"], p.get("summary", "")[:200], body, og, depth=2, kind="article", head=sch)
+    page(rel, p["title"], own_excerpt(p, 200), body, og, depth=2, kind="article", head=sch)
 
 # seminars
 for s in seminars:
@@ -528,7 +534,7 @@ body = f'''<section class="intro">
 <h1>{E(site["name"])}</h1><p class="tagline">{E(site.get("tagline",""))}</p>
 </section>
 {f'<section id="seminars"><h2>The Classroom <a class="more-link" href="classroom/index.html">All seminars →</a></h2><p class="section-lede">A companion page for each seminar: a brief of the readings, two podcast takes and a short quiz.</p><ul class="list">{"".join(seminar_item(s) for s in seminars[:6])}</ul></section>' if seminars else ""}
-<section id="featured"><h2>Selected papers</h2><div class="cards">{"".join(f"""<a class="card" href="papers/{p['slug']}/index.html"><span class="k">{E(courses.get(p['course'],{}).get('title',''))}</span><span class="t">{E(p['title'])}</span><span class="s">{E(p['summary'][:150].rsplit(' ',1)[0])}…</span></a>""" for p in featured)}</div></section>
+<section id="featured"><h2>Selected papers</h2><div class="cards">{"".join(f"""<a class="card" href="papers/{p['slug']}/index.html"><span class="k">{E(courses.get(p['course'],{}).get('title',''))}</span><span class="t">{E(p['title'])}</span><span class="s">{E(own_excerpt(p, 150))}</span></a>""" for p in featured)}</div></section>
 <section id="papers"><h2>All papers</h2>{strand_html}</section>
 <section id="courses"><h2>Courses</h2><ul class="list">{course_html}</ul></section>
 <section id="about" class="about"><h2>About</h2><p class="bio">{E(site.get("bio",""))}</p>{f'<p class="links">{links}</p>' if links else ""}</section>'''
