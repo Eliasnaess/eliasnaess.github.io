@@ -10,7 +10,7 @@
 @font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
 @font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(fonts/inter-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF}
 
-:root{--bg:#FFFCF0;--bg2:#F2F0E5;--line:#DAD8CE;--mute:#6F6E69;--ink:#100F0F;--acc:#24837B;--acc-ink:#FFFCF0;
+:root{--bg:#FFFCF0;--bg2:#F2F0E5;--line:#DAD8CE;--mute:#67665F;--ink:#100F0F;--acc:#1E726C;--acc-ink:#FFFCF0;
 --serif:Newsreader,Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#100F0F;--bg2:#1C1B1A;--line:#343331;--mute:#878580;--ink:#CECDC3;--acc:#3AA99F;--acc-ink:#100F0F;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#100F0F;--bg2:#1C1B1A;--line:#343331;--mute:#878580;--ink:#CECDC3;--acc:#3AA99F;--acc-ink:#100F0F;color-scheme:dark}
@@ -186,3 +186,8 @@ button.pri,.fc-ctl .pri{background:var(--acc);border-color:var(--acc);color:var(
 .sa .model{padding:.7rem .9rem;border-left:3px solid var(--acc);background:var(--bg2);margin:.4rem 0}.sa .model p{margin:.2rem 0}ul.chk{list-style:none;padding:0;margin:.2rem 0;font:.88rem var(--sans)}
 ul.traps{list-style:none;padding:0;display:grid;gap:.5rem}ul.traps li{padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px}ul.traps b{display:block;font:600 .92rem var(--sans)}ul.traps span{font-size:.95rem}
 details.nlm{margin:1rem 0;border:1px solid var(--line);border-radius:10px;padding:.2rem .9rem}details.nlm>summary{cursor:pointer;font:600 .95rem var(--sans);padding:.5rem 0}
+
+/* touch targets: at least 44px on phones */
+@media (max-width:560px){.top nav a,.foot a,.kicker a,.dl,.more-link{display:inline-flex;align-items:center;min-height:44px}.top nav{gap:0 18px}.top{padding-block:12px}}
+/* respect reduced motion */
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

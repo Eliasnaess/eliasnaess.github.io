@@ -1,3 +1,4 @@
+const SMOOTH = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
 document.addEventListener("click", async (e) => {
   const s = e.target.closest("[data-share]");
   if (s) {
@@ -31,7 +32,7 @@ document.querySelectorAll(".arc-scroller").forEach((w) => {
   const upd = () => { const max = a.scrollWidth - a.clientWidth - 1;
     w.classList.toggle("fits", max <= 0); w.classList.toggle("l", a.scrollLeft > 1); w.classList.toggle("r", a.scrollLeft < max);
     prev.disabled = a.scrollLeft <= 1; next.disabled = a.scrollLeft >= max; };
-  const step = (d) => a.scrollBy({ left: d * Math.max(a.clientWidth * 0.7, 120), behavior: "smooth" });
+  const step = (d) => a.scrollBy({ left: d * Math.max(a.clientWidth * 0.7, 120), behavior: SMOOTH });
   prev.addEventListener("click", () => step(-1)); next.addEventListener("click", () => step(1));
   a.addEventListener("scroll", upd, { passive: true }); addEventListener("resize", upd);
   a.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") { e.preventDefault(); step(1); } if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); } });
@@ -68,7 +69,7 @@ document.querySelectorAll(".arc-scroller").forEach((w) => {
   const show = (k, push) => { $$(".ptab").forEach((t) => (t.hidden = t.id !== "tab-" + k));
     $$(".ptabs [data-tab]").forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === k ? "true" : "false"));
     if (push) history.replaceState(null, "", "#" + k); if (k === "plan") progress(); };
-  $$(".ptabs [data-tab]").forEach((b) => b.addEventListener("click", () => { show(b.dataset.tab, true); $(".ptabs").scrollIntoView({ block: "start", behavior: "smooth" }); }));
+  $$(".ptabs [data-tab]").forEach((b) => b.addEventListener("click", () => { show(b.dataset.tab, true); $(".ptabs").scrollIntoView({ block: "start", behavior: SMOOTH }); }));
   $$("[data-go]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); show(a.dataset.go, true); $(".ptabs").scrollIntoView({ block: "start" }); }));
   const h = location.hash.slice(1); if ($("#tab-" + h)) show(h); 
 
@@ -147,7 +148,7 @@ document.querySelectorAll(".arc-scroller").forEach((w) => {
     r.innerHTML = `<p class="big">${right} / 30 <span>(${Math.round((right / 30) * 100)}%)</span></p><p>${byW}</p><p class="hint">Best so far: ${best}/30 over ${S.mocks.length} attempt${S.mocks.length > 1 ? "s" : ""}. Scroll down: every question now shows the right answer and why.</p><button type="button" class="pri" data-mock-again>New mock quiz</button>`;
     $("[data-mock-submit]").hidden = true; $("[data-timer]").textContent = "Finished";
     r.querySelector("[data-mock-again]").addEventListener("click", () => { $("[data-mock-submit]").hidden = false; $("[data-mock-start] ").click(); });
-    r.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    r.scrollIntoView({ behavior: SMOOTH, block: "start" }); }
 
   // short answers
   document.addEventListener("click", (e) => { const b = e.target.closest(".reveal2"); if (b) { b.nextElementSibling.hidden = false; b.remove(); } });

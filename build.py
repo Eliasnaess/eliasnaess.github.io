@@ -203,9 +203,11 @@ def og_card(path, kicker, title, sub=""):
     d.text((W - 80, H - 85), "Leiden University", font=ImageFont.truetype(FONT_B, 28), fill="#6F6E69", anchor="ra")
     os.makedirs(os.path.dirname(path), exist_ok=True); img.save(path, optimize=True)
 
-def page(rel, title, desc, body, og=None, depth=0, kind="website"):
+SITEMAP = []
+def page(rel, title, desc, body, og=None, depth=0, kind="website", head=""):
     up = "../" * depth
-    url = f"{BASE}/{rel}" if BASE else ""
+    if rel != "404.html": SITEMAP.append(rel)
+    url = (f"{BASE}/" + (rel[:-len("index.html")] if rel.endswith("index.html") else rel)) if BASE else ""
     og_img = f"{BASE}/{og}" if (BASE and og) else (f"{up}{og}" if og else "")
     full = f"{title} · {site['name']}" if title != site["name"] else title
     doc = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
@@ -215,6 +217,7 @@ def page(rel, title, desc, body, og=None, depth=0, kind="website"):
 <meta property="og:site_name" content="{E(site['name'])}">{f'<meta property="og:url" content="{url}">' if url else ''}
 {f'<meta property="og:image" content="{og_img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">' if og_img else ''}
 <meta name="twitter:card" content="summary_large_image">
+{f'<link rel="canonical" href="{url}">' if url else ''}{head}
 <link rel="icon" href="{up}favicon.svg"><link rel="stylesheet" href="{up}style.css">
 </head><body>
 <header class="top"><a class="home" href="{up}index.html">{E(site['name'])}</a><nav><a href="{up}classroom/index.html">Classroom</a><a href="{up}index.html#papers">Papers</a><a href="{up}index.html#courses">Courses</a><a href="{up}index.html#about">About</a></nav></header>
@@ -232,13 +235,13 @@ def page(rel, title, desc, body, og=None, depth=0, kind="website"):
 def share_btn(): return '<button class="share" data-share>Share link</button>'
 
 STRANDS = [("legitimacy", "Legitimacy & authority"), ("norway", "Norway in the world"), ("mind", "Freedom & the mind")]
-def paper_item(p, up=""):
+def paper_item(p, up="", show_course=True):
     sub = f'<span class="sub">{E(p["subtitle"])}</span>' if p.get("subtitle") else ""
     c = courses.get(p.get("course"), {})
     return f'''<li><a href="{up}papers/{p["slug"]}/index.html"><span class="t">{E(p["title"])}</span>{sub}
-<span class="meta">{E(c.get("title",""))} · {nice_date(p.get("date"))} · {p["minutes"]} min read</span></a></li>'''
+<span class="meta">{(E(c.get("title","")) + " · ") if show_course else ""}{nice_date(p.get("date"))} · {p["minutes"]} min read</span></a></li>'''
 
-def seminar_item(s, up=""):
+def seminar_item(s, up="", show_course=True):
     c = courses[s["course"]]
     bits = []
     if s.get("prep"): bits += ["Quiz prep", f'{len(s["prep"].get("mcq", []))} questions', "Flashcards", "Mock quiz"]
@@ -249,7 +252,7 @@ def seminar_item(s, up=""):
     if s.get("quiz") and not s.get("prep"): bits.append("Quiz")
     if s["docs"] and not s.get("brief"): bits.append("Notes")
     return f'''<li><a href="{up}courses/{s["course"]}/{s["slug"]}/index.html"><span class="t">{E(s["title"])}</span>
-<span class="meta">{E(c["title"])}{(" · " + c.get("unit","Week") + " " + str(s["week"])) if s.get("week") else ""}{(" · " + day_date(s.get("date"))) if s.get("date") else ""}{(" · " + " · ".join(bits)) if bits else ""}</span></a></li>'''
+<span class="meta">{" · ".join(x for x in [E(c["title"]) if show_course else "", (c.get("unit","Week") + " " + str(s["week"])) if s.get("week") else "", day_date(s.get("date")) if s.get("date") else ""] + bits if x)}</span></a></li>'''
 
 # ---------- media processing ----------
 def publish_seminar_media(s, dest):
@@ -408,7 +411,13 @@ for p in papers:
 <div class="prose">{render_paper(p["body"])}</div>
 </article>
 <section class="more"><h2>More papers</h2><ul class="list">{"".join(paper_item(q, "../../") for q in others)}</ul></section>'''
-    page(rel, p["title"], p.get("summary", "")[:200], body, og, depth=2, kind="article")
+    d = str(p.get("date", ""))[:10].replace("-", "/")
+    sch = (f'\n<meta name="citation_title" content="{E(p["title"] + (((" " if p["title"].rstrip()[-1:] in "?!" else ": ") + p["subtitle"]) if p.get("subtitle") else ""))}">'
+           f'<meta name="citation_author" content="{E(site.get("citation_author", "Næss, Elias Andreas"))}">'
+           + (f'<meta name="citation_publication_date" content="{d}">' if d else "")
+           + '<meta name="citation_technical_report_institution" content="Leiden University"><meta name="citation_language" content="en">'
+           + (f'<meta name="citation_abstract_html_url" content="{BASE}/papers/{p["slug"]}/">' if BASE else ""))
+    page(rel, p["title"], p.get("summary", "")[:200], body, og, depth=2, kind="article", head=sch)
 
 # seminars
 for s in seminars:
@@ -491,9 +500,9 @@ for c in live_courses:
     og = f"og/course-{c['slug']}.png"; og_card(os.path.join(OUT, og), c["term"] + " · Leiden University", c["title"], c.get("summary", ""))
     body = f'''<article class="course">
 <p class="kicker">{E(c["term"])} · Leiden University</p><h1>{E(c["title"])}</h1><p class="lead">{E(c.get("summary",""))}</p>
-<div class="bar"><span>{len(c["seminars"])} seminar{'s' if len(c["seminars"])!=1 else ''} · {len(c["papers"])} paper{'s' if len(c["papers"])!=1 else ''}</span><span class="actions">{share_btn()}</span></div>
-{f'<h2>Seminar materials</h2><ul class="list">{"".join(seminar_item(s, "../../") for s in c["seminars"])}</ul>' if c["seminars"] else ""}
-{f'<h2>My papers</h2><ul class="list">{"".join(paper_item(p, "../../") for p in c["papers"])}</ul>' if c["papers"] else ""}
+<div class="bar"><span>{" · ".join(x for x in [f'{len(c["seminars"])} seminar' + ('s' if len(c["seminars"])!=1 else '') if c["seminars"] else "", f'{len(c["papers"])} paper' + ('s' if len(c["papers"])!=1 else '') if c["papers"] else ""] if x)}</span><span class="actions">{share_btn()}</span></div>
+{f'<h2>Seminar materials</h2><ul class="list">{"".join(seminar_item(s, "../../", show_course=False) for s in c["seminars"])}</ul>' if c["seminars"] else ""}
+{f'<h2>My papers</h2><ul class="list">{"".join(paper_item(p, "../../", show_course=False) for p in c["papers"])}</ul>' if c["papers"] else ""}
 </article>'''
     page(f"courses/{c['slug']}/index.html", c["title"], c.get("summary", ""), body, og, depth=2)
 
@@ -501,7 +510,7 @@ for c in live_courses:
 by_course = [c for c in live_courses if c["seminars"]]
 cl_body = '<article class="course"><p class="kicker">Leiden University · Seminar companions</p><h1>The Classroom</h1><p class="lead">One page per seminar: what the readings ask, the key concepts and cases, two podcast takes, and a short quiz to check you got it. Read, listen, test.</p>'
 for c in by_course:
-    cl_body += f'<h2>{E(c["title"])}</h2><ul class="list">{"".join(seminar_item(x, "../") for x in sorted(c["seminars"], key=lambda x: str(x.get("date","")), reverse=True))}</ul>'
+    cl_body += f'<h2>{E(c["title"])}</h2><ul class="list">{"".join(seminar_item(x, "../", show_course=False) for x in sorted(c["seminars"], key=lambda x: str(x.get("date","")), reverse=True))}</ul>'
 cl_body += "</article>"
 og_card(os.path.join(OUT, "og/classroom.png"), "Leiden University", "The Classroom", "Seminar briefs, podcasts and quizzes")
 page("classroom/index.html", "The Classroom", "Seminar briefs, podcasts and quizzes for Leiden courses.", cl_body, "og/classroom.png", depth=1)
@@ -527,6 +536,13 @@ page("index.html", site["name"], site.get("tagline", ""), body, "og/home.png", d
 
 # 404
 page("404.html", "Not found", "Page not found", f'<article><h1>Not here</h1><p class="lead">This page has moved or never existed. <a href="{(BASE + "/") if BASE else "index.html"}">Go to the home page</a>.</p></article>')
+# sitemap.xml + robots.txt (search engines)
+if BASE and not PREVIEW:
+    today = datetime.date.today().isoformat()
+    def loc(r): return f"{BASE}/" if r == "index.html" else f"{BASE}/{r[:-len('index.html')] if r.endswith('/index.html') else r}"
+    sm = "".join(f"<url><loc>{E(loc(r))}</loc><lastmod>{today}</lastmod></url>" for r in sorted(set(SITEMAP)))
+    open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
+    open(os.path.join(OUT, "robots.txt"), "w", encoding="utf-8").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 print(f"Built {len(papers)} papers, {len(seminars)} seminar pages, {len(live_courses)} courses → docs/")
 if R2_KEYS:
     print(f"Audio streams from {AUDIO_BASE} — make sure these are uploaded to R2 (same paths):")
