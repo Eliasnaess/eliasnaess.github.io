@@ -1,0 +1,74 @@
+course_arc:
+  - {week: 1, date: "2026-10-27", topic: "Recognizing Institutions", now: false}
+  - {week: 2, date: "2026-10-29", topic: "The Strength of Institutions", now: false}
+  - {week: 3, date: "2026-11-03", topic: "Institutional Weakness and Democracy", now: false}
+  - {week: 4, date: "2026-11-05", topic: "Institutional Weakness and Development", now: false}
+  - {week: 5, date: "2026-11-10", topic: "State Capacity", now: false}
+  - {week: 6, date: "2026-11-12", topic: "Society's Role in Building State Capacity", now: false}
+  - {week: 7, date: "2026-11-17", topic: "Delegation, Discretion, Ambiguity and Agency", now: false}
+  - {week: 8, date: "2026-11-19", topic: "Non-Compliance", now: false}
+  - {week: 9, date: "2026-11-24", topic: "Informal Institutions", now: false}
+  - {week: 10, date: "2026-11-26", topic: "Forbearance", now: false}
+  - {week: 11, date: "2026-12-01", topic: "Institutional Ambition", now: false}
+  - {week: 12, date: "2026-12-03", topic: "Institutional Stability and Fragility", now: true}
+  - {week: 13, date: "2026-12-08", topic: "Exogenous Institutional Strengthening", now: false}
+  - {week: 14, date: "2026-12-10", topic: "Endogenous Institutional Strengthening", now: false}
+  - {week: 15, date: "2026-12-15", topic: "In-class exam", now: false}
+context: "This class opens the course's last block, on institutional change. Class 2 defined strength as enforcement plus stability; since then the course has mostly looked at enforcement (state capacity, discretion, non-compliance, forbearance). Today the focus is on the other dimension, durability: why rules are replaced again and again, why some never lock in, when politics leaves formal arenas, and when strength itself becomes the problem. It sets up the two classes on exogenous and endogenous strengthening (8 and 10 December)."
+brief:
+  key_questions:
+    - "Why are formal rules in some countries replaced again and again instead of locking in?"
+    - "Can a weakly enforced institution be stable, and can changing enforcement count as institutional change?"
+    - "When do actors take politics out of Congress and into the street, and why can that become self-reinforcing?"
+    - "Can institutions be too strong for democracy?"
+  key_concepts:
+    - {term: "Enforcement and durability", def: "The two dimensions of institutional strength: whether rules are applied in practice, and whether they survive shifts in power and preferences. Weak environments score low on both, which shortens actors' time horizons.", who: "Levitsky & Murillo (2013)"}
+    - {term: "Serial replacement", def: "Institutional change that is frequent and radical, unlike punctuated equilibrium (infrequent, radical) or gradual change (frequent, incremental). Example: Venezuela's thirteen electoral laws between 1958 and 1998.", who: "Levitsky & Murillo (2013)"}
+    - {term: "Born weak (institutional incongruence)", def: "Rules written under high uncertainty, or by rule writers who do not include de facto power holders, are vulnerable from the start; regime instability, electoral volatility, inequality, borrowing and rapid design make this more likely.", who: "Levitsky & Murillo (2013)"}
+    - {term: "Window dressing and activation", def: "Rules kept on the books but not enforced (often for international or domestic legitimacy) can stabilize formal institutions; later enforcement can 'activate' them, as in Mexico's democratization under the 1917 Constitution.", who: "Levitsky & Murillo (2013)"}
+    - {term: "Chronic instability", def: "A sequence of junctures that fail to become critical: each brings institutional change but no lock-in, so regimes replace each other in quick succession.", who: "Bernhard (2015)"}
+    - {term: "Alternative political technologies (APTs)", def: "Ways of influencing policy outside formal arenas, such as protests, roadblocks and threats of economic damage. Low-institutionalization equilibria form where APTs are cheap and damaging, the economy is poorer and de jure power is asymmetric.", who: "Scartascini & Tommasi (2012)"}
+    - {term: "Countermajoritarian institutions (CMIs)", def: "Rules that limit majority rule. They can be governance or electoral, hardwired or malleable, universal or partisan-tilted; partisan-tilted CMIs can invite hardball and democratic erosion.", who: "Helmke & Paine"}
+  takeaways:
+    - "Levitsky and Murillo: in weak institutional environments change is often frequent and radical, rooted in how rules are born; and because enforcement is discretionary, non-enforcement can keep rules stable and stricter enforcement can change them without rewriting them."
+    - "Bernhard: historical institutionalism has a stability bias. Shocks, a mismatch between the conditions that open a juncture and those needed to reproduce its outcome, and shifting coalitions can stop lock-in, as in Germany from 1918 until the Federal Republic of 1949."
+    - "Scartascini and Tommasi: institutionalization is an equilibrium choice. Similar countries can be stuck at different levels, and asymmetric de jure power pushes the under-represented toward the street."
+    - "Helmke and Paine: strength is not always good. Durable countermajoritarian rules that once bought stability can be captured by one party when its voters sort geographically, and checks and balances then spread the capture."
+  cases:
+    - {name: "Constitutions in Bolivia and Ecuador", reading: "Levitsky & Murillo (2013)", detail: "Bolivia's first constitution (1826) lasted five years and was replaced again in 1831, 1834, 1839 and later; Ecuador changed constitutions in 1978, 1998 and 2008, more than twenty times since independence."}
+    - {name: "PRI Mexico and the dedazo", reading: "Levitsky & Murillo (2013)", detail: "The 1917 Constitution survived the century because clauses threatening the PRI went unenforced, and an informal rule let sitting presidents choose their successors."}
+    - {name: "Germany, 1918–1949", reading: "Bernhard (2015)", detail: "Three junctures (1918–19, 1930–33, 1945–49) and two short-lived regimes (Weimar and the Nazi dictatorship); lock-in came only with the Federal Republic."}
+    - {name: "Argentina vs Costa Rica", reading: "Scartascini & Tommasi (2012), quoting Przeworski", detail: "In Argentina contentious issues bring crowds to the Plaza de Mayo and pickets to the roads; in Costa Rica conflicts are processed through parties, Congress, the presidency and the courts."}
+    - {name: "US Senate and Electoral College", reading: "Helmke & Paine", detail: "Hardwired protections for small states were long partisan-neutral; demographic sorting now gives them a distinct partisan tilt, with spillovers to other institutions."}
+  readings:
+    - {author: "Levitsky & Murillo", year: 2013, title: "Lessons from Latin America: Building Institutions on Weak Foundations", pages: "93–107", one_line: "Serial replacement, institutions born weak, and enforcement as a mode of institutional change."}
+    - {author: "Bernhard", year: 2015, title: "Chronic Instability and the Limits of Path Dependence", pages: "976–991", one_line: "Three mechanisms that block lock-in, probed on Germany 1918–1949."}
+    - {author: "Scartascini & Tommasi", year: 2012, title: "The Making of Policy: Institutionalized or Not?", pages: "787–801", one_line: "A formal model of when actors use formal arenas or alternative political technologies, with multiple equilibria."}
+    - {author: "Helmke & Paine", year: 2022, title: "When Strong Institutions Undermine Strong Democracies", pages: "workshop paper, 12 pp.", one_line: "How countermajoritarian institutions can turn from stabilizers into engines of democratic erosion."}
+quiz:
+  - type: mc
+    q: "In Levitsky and Murillo's typology, institutional change that is frequent and radical is called:"
+    options: ["Serial replacement", "Punctuated equilibrium", "Gradual change", "Layering"]
+    answer: 0
+    why: "Punctuated equilibrium is infrequent and radical, gradual change (Mahoney and Thelen) frequent and incremental; serial replacement is their label for frequent and radical."
+  - type: mc
+    q: "According to Levitsky and Murillo, how could Mexico's 1917 Constitution survive the whole century under the PRI?"
+    options: ["Clauses that threatened the PRI were not enforced", "It was nearly impossible to amend", "Courts enforced it strictly", "It was written by de facto power holders only"]
+    answer: 0
+    why: "Non-enforcement lowered the stakes of the formal rules, so powerful actors had little reason to overturn them; Mexico later democratized by activating them."
+  - type: mc
+    q: "Which of these is NOT one of Bernhard's three mechanisms that block institutional lock-in?"
+    options: ["Strong judicial review", "External shocks", "A mismatch between the logic of change and mechanisms of reproduction", "Changing actor configurations and coalitions"]
+    answer: 0
+    why: "Bernhard names exogenous structural disruption, endogenous 'confounding conditions' and changing coalitions."
+  - type: mc
+    q: "In Scartascini and Tommasi's model, which change makes a low-institutionalization equilibrium more likely?"
+    options: ["More asymmetric de jure political power", "A wealthier economy", "Costlier alternative political technologies", "Less damaging alternative political technologies"]
+    answer: 0
+    why: "Institutionalization rises with wealth and with costlier or less damaging APTs; asymmetric de jure power pushes under-represented actors toward the street."
+  - type: short
+    q: "How can institutions be too weak and too strong at the same time? Use two of the readings."
+    model: "Levitsky and Murillo show rules that are weak in durability and enforcement, so actors cannot plan and keep rewriting them. Helmke and Paine show the opposite problem: hardwired countermajoritarian rules are durable, but once demographic sorting tilts them toward one party they invite hardball and capture. A polity can have both: weakly enforced norms of restraint alongside rigid formal rules that reward their violation."
+  - type: short
+    q: "Use Bernhard's three mechanisms to explain why Germany's first two junctures (1918–19 and 1930–33) did not lock in, while the third (1945–49) did."
+    model: "External shocks did much of the work: defeat in 1918 opened the first juncture, and the Great Depression hit before the Weimar Republic had locked in (the hyperinflation of 1921–24, by contrast, it survived). Anti-system forces on right and left and unstable coalitions kept the reproduction of the Republic's institutions in doubt. Total defeat in 1945, occupation and division then reshaped which actors mattered, and the Federal Republic locked in. Check the actor-configuration details against Bernhard's own text."
