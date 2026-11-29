@@ -6,7 +6,7 @@ summary: How do we turn old paper into evidence? Kim shows how to find your way 
 labels:
   deep-dive-long: "How archives lie to qualitative researchers · long"
   deep-dive-standard: "How political scientists misuse archives · standard"
-r2_audio:
+r2_audio_pending:
   deep-dive-long.mp3: 60
   deep-dive-standard.mp3: 24
 image_notes:
