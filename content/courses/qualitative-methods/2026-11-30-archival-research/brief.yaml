@@ -1,0 +1,66 @@
+course_arc:
+  - {week: 1, date: "2026-10-26", topic: "Research questions, concepts, and causal inference", now: false}
+  - {week: 2, date: "2026-11-02", topic: "Cross-case methods: case selection and comparison", now: false}
+  - {week: 3, date: "2026-11-09", topic: "Within-case methods: process tracing", now: false}
+  - {week: 4, date: "2026-11-16", topic: "Ethics of field research; ethnographic research", now: false}
+  - {week: 5, date: "2026-11-23", topic: "Interviewing", now: false}
+  - {week: 6, date: "2026-11-30", topic: "Archival research", now: true}
+  - {week: 7, date: "2026-12-07", topic: "Content and discourse analysis", now: false}
+  - {week: 8, date: "2026-12-16", topic: "Final exam", now: false}
+context: "After ethnography (week 4) and interviewing (week 5), this is the third and last data-collection method: working with documents that someone else made and someone else chose to keep. It speaks directly to case selection (week 2), because choosing which files to read is a selection problem, and to process tracing (week 3), because archival timelines are its raw material. Weeks 4–6 are the material for the written paper due Friday 4 December; content and discourse analysis follows in week 7."
+brief:
+  key_questions:
+    - "What is an archive, and whose choices decide what ends up in it?"
+    - "How do you find your way into a vast archive without reading it 'at random' or only where your hypothesis points?"
+    - "How should a source be read: for what it says, or for what it is doing?"
+    - "What has to change when archival material is used to test causal claims rather than to describe?"
+  key_concepts:
+    - {term: "Archive (three senses)", def: "A physical place where records are kept, a virtual repository of digitized records, or, most abstractly, any embodiment of collective memory.", who: "Kim (2024)"}
+    - {term: "Provenance and original order", def: "Records are arranged by who created them and kept in the creator's order, not by date, topic or place. The standard hierarchy runs collection → fonds (record group) → series → file → item.", who: "Kim (2024)"}
+    - {term: "Metarecords", def: "Finding aids (inventories of a collection with its provenance, contents and size), indexes or catalogues (lists with call numbers) and research guides (narrative introductions by archivists). The best way in is to consult them repeatedly.", who: "Kim (2024); Schrag (2021) ch. 9"}
+    - {term: "Survival, transfer and source bias", def: "Records are lost non-randomly over time (survival), producing institutions hold back or discard sensitive files when transferring them (transfer), and institutions record what they care about and power that worked (source).", who: "Lee (2022); Kim (2024) adds reinforcement and digitization bias"}
+    - {term: "Sampling frame", def: "An explicit rule, fixed before the main analysis, for which material will be read, for example all files of one department for one period. Everything inside the frame is analysed and reported.", who: "Lee (2022)"}
+    - {term: "Archive-within-an-archive", def: "The researcher's own curated record: a running timeline that logs every document consulted, including the irrelevant ones, which guards against cherry-picking and helps spot negative events.", who: "Kim (2024)"}
+    - {term: "Critical reading", def: "Asking what a text is doing, not only what it is saying (Neusner), and testing its credibility: is it lying, making unfounded claims, undercut by its own evidence, or resting on unwarranted assumptions?", who: "Schrag (2021) ch. 10"}
+  takeaways:
+    - "Kim: every archive is shaped by audience and preservation. Start from the metarecords and from the sources cited in the best existing histories, then build your own timeline that also records what did not matter."
+    - "Schrag: sources are fragments of what was observed, remembered, recorded and kept; they are mostly records of the powerful and none speaks for itself. Look for patterns and for breaks in them, read critically, and aim for plausible rather than proven causal claims."
+    - "Lee: political scientists usually make short 'dips' into huge archives with strong hypotheses, which invites confirmation bias. Fix a sampling frame, learn how the producing institution worked, and tell readers exactly how the material was gathered."
+    - "Together: the archive is not a neutral window on the past. The methods of weeks 2 and 3 (case selection, process tracing) only work on archival evidence if the selection of documents is itself designed and reported."
+  cases:
+    - {name: "Opium regulation in British Burma", reading: "Kim (2024)", detail: "Working in the India Office Records at the British Library (about 14 km of shelving); her example timeline logs excise reports from 1889 and 1890 as irrelevant and one from 1906 on a colony-wide opium restriction as central."}
+    - {name: "Police records of 18th-century Paris", reading: "Kim (2024), citing Farge", detail: "Interrogations and complaints give voice to people who rarely left records, but the audience was the police and preservation served surveillance; women spoke differently in complaints than in formulaic interrogations."}
+    - {name: "Ranke in Vienna, 1827", reading: "Schrag (2021) ch. 9", detail: "Ranke's archival turn: reading original state papers let him overturn two centuries of accounts, some based on forged documents."}
+    - {name: "The WPA ex-slave narratives", reading: "Schrag (2021) ch. 5", detail: "Interviews from the 1930s, mostly by white interviewers, are problematic but usable if read critically and checked against other sources."}
+    - {name: "India's Emergency, 1975–77", reading: "Lee (2022)", detail: "Home Ministry files are a curated subset and the Shah Commission hunted for irregular, politically linked cases, so an undirected search supports a personalistic story. Reading all state MISA scrutiny files shows that in Uttar Pradesh only 19.5% of detentions (1,405 of 7,185) were political."}
+  readings:
+    - {author: "Kim", year: 2024, title: "Locating and Working with Historical Data (Cyr & Goodman ch. 22)", pages: "255–264", one_line: "A practical guide: archive types and terminology, entering through metarecords, building your own archive-within-an-archive, and five biases."}
+    - {author: "Schrag", year: 2021, title: "The Princeton Guide to Historical Research, ch. 5, 9 and 10", pages: "103–119, 186–224", one_line: "The historian's craft: what sources are and whose they are, how to work in archives, and how to read sources for patterns, credibility and causation."}
+    - {author: "Lee", year: 2022, title: "The Library of Babel: How (and How Not) to Use Archival Sources in Political Science", pages: "author's version, 39 pp.", one_line: "Why archival hypothesis testing invites confirmation bias, three best practices, and the Indian Emergency as a worked example."}
+quiz:
+  - type: mc
+    q: "In archival terminology, which level of the hierarchy groups records that share the same provenance?"
+    options: ["The fonds (record group)", "The collection", "The item", "The finding aid"]
+    answer: 0
+    why: "Kim: a collection need not share provenance; within it, the fonds is the highest level at which records share provenance, divided into series, files and items."
+  - type: mc
+    q: "A government keeps its most embarrassing files in its active records and never sends them to the national archive. Lee calls this:"
+    options: ["Transfer bias", "Survival bias", "Source bias", "Reinforcement bias"]
+    answer: 0
+    why: "Transfer bias arises in the gap between the producing institution and the archive; survival bias is later loss or destruction, source bias is what institutions chose to record in the first place."
+  - type: mc
+    q: "Why does Kim tell researchers to log the documents that turned out to be irrelevant?"
+    options: ["It guards against cherry-picking and helps identify negative events", "Archives require it for copyright reasons", "It replaces the need for a finding aid", "It makes the sample statistically random"]
+    answer: 0
+    why: "The running timeline records all documents consulted, which answers accusations of cherry-picking and shows years where expected events are absent."
+  - type: mc
+    q: "Schrag's chapter on interpreting sources warns especially against which causal fallacy?"
+    options: ["Post hoc ergo propter hoc", "The ecological fallacy", "Selecting on the dependent variable", "Omitted variable bias"]
+    answer: 0
+    why: "Citing Fischer's fallacies of causation, Schrag singles out assuming that because one event followed another, the first caused the second."
+  - type: short
+    q: "Why does Lee think political scientists are more exposed to archival confirmation bias than historians?"
+    model: "Historians typically spend long periods in an archive and read widely, so their conclusions rest on more of it, and they often confine themselves to well-documented topics. Political scientists usually make a short 'dip' alongside other methods, want broad causal generalizations, and arrive with strong hypotheses, so an inductive 'hound dog' search finds confirming material."
+  - type: short
+    q: "Design an archival component for a thesis on why a ministry adopted a reform. Use one idea from each reading."
+    model: "Kim: start from the finding aids and the sources cited in the best histories, and keep a timeline of every file read, including irrelevant ones. Schrag: read each memo critically for its agenda and author, and treat claims of causation as plausible inference. Lee: before the main analysis, fix a sampling frame (e.g. all files of the ministry's planning unit for the reform years), learn how paper flowed in the ministry, and report the frame, its gaps and how far the files agree."
