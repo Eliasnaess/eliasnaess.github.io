@@ -18,4 +18,4 @@ labels:
 - Abdul-Rahim Mohammed (2024), "'You can tell they are just villagers when you look at them': a phenomenological study of street-level bureaucrats' differential treatment of clients in a Ghanaian rural hospital", ch. 10 of the same volume
 - David Ehrhardt (2017), "Indigeneship, bureaucratic discretion, and institutional change in Northern Nigeria", *African Affairs* 116(464)
 
-**Where to start:** both episodes take the readings from the centre outwards: provinces, then the executive bureaucracy, then the frontline, then ambiguity, and ends by asking whether this kind of weakness is chosen or suffered. Infographics are on their way.
+**Where to start:** both episodes take the readings from the centre outwards: provinces, then the executive bureaucracy, then the frontline, then ambiguity, and ends by asking whether this kind of weakness is chosen or suffered. The two infographics map why rules on paper diverge from rules in practice and who bends them in each reading.
