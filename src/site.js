@@ -25,7 +25,33 @@ document.addEventListener("click", (e) => {
   const r = e.target.closest(".reveal");
   if (r) { r.nextElementSibling.hidden = false; r.remove(); }
 });
-document.querySelectorAll(".arc .now").forEach((n) => { const a = n.parentElement; a.scrollLeft = n.offsetLeft - a.clientWidth / 2 + n.clientWidth / 2; });
+// Course week strip: arrows, wheel, drag, edge fades; centred on this seminar
+document.querySelectorAll(".arc-scroller").forEach((w) => {
+  const a = w.querySelector(".arc"), prev = w.querySelector(".prev"), next = w.querySelector(".next");
+  const upd = () => { const max = a.scrollWidth - a.clientWidth - 1;
+    w.classList.toggle("fits", max <= 0); w.classList.toggle("l", a.scrollLeft > 1); w.classList.toggle("r", a.scrollLeft < max);
+    prev.disabled = a.scrollLeft <= 1; next.disabled = a.scrollLeft >= max; };
+  const step = (d) => a.scrollBy({ left: d * Math.max(a.clientWidth * 0.7, 120), behavior: "smooth" });
+  prev.addEventListener("click", () => step(-1)); next.addEventListener("click", () => step(1));
+  a.addEventListener("scroll", upd, { passive: true }); addEventListener("resize", upd);
+  a.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") { e.preventDefault(); step(1); } if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); } });
+  // vertical mouse wheel scrolls the strip sideways, and hands back to the page at either end
+  a.addEventListener("wheel", (e) => { if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+    const max = a.scrollWidth - a.clientWidth; if ((e.deltaY < 0 && a.scrollLeft <= 0) || (e.deltaY > 0 && a.scrollLeft >= max - 1)) return;
+    e.preventDefault(); a.scrollLeft += e.deltaY; }, { passive: false });
+  // click-and-drag with a mouse (touch already swipes natively)
+  let x0 = 0, s0 = 0, moved = false, down = false;
+  a.addEventListener("pointerdown", (e) => { if (e.pointerType !== "mouse" || e.button) return; down = true; moved = false; x0 = e.clientX; s0 = a.scrollLeft; });
+  addEventListener("pointermove", (e) => { if (!down) return; const dx = e.clientX - x0;
+    if (!moved && Math.abs(dx) > 5) { moved = true; a.classList.add("dragging"); }
+    if (moved) a.scrollLeft = s0 - dx; });
+  addEventListener("pointerup", () => { if (!down) return; down = false; a.classList.remove("dragging"); });
+  a.addEventListener("click", (e) => { if (moved) { e.preventDefault(); moved = false; } }, true);
+  a.addEventListener("dragstart", (e) => e.preventDefault());
+  const n = a.querySelector(".now");
+  if (n) { a.style.scrollBehavior = "auto"; a.scrollLeft = n.offsetLeft - a.offsetLeft - a.clientWidth / 2 + n.clientWidth / 2; a.style.scrollBehavior = ""; }
+  upd();
+});
 // Classroom quiz-prep edition: tabs, flashcards, practice, mock quiz, progress
 (() => {
   const el = document.getElementById("prep-data"); if (!el) return;

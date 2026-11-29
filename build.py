@@ -284,8 +284,23 @@ def glance_html(s):
     arc_html = ""
     if arc:
         nowi = next((i for i, a in enumerate(arc) if a.get("now")), -1)
-        dots = "".join(f'<li class="{"now" if i == nowi else ("past" if nowi >= 0 and i < nowi else "next")}" title="{E(str(a.get("topic","")))}"><span class="num">{E(str(a.get("week","")))}</span><span class="tp">{E(str(a.get("topic","")))}</span></li>' for i, a in enumerate(arc))
-        arc_html = f'<div class="arc-wrap"><h3>Where this fits in the course</h3>{f"<p>{E(s["context"])}</p>" if s.get("context") else ""}<ol class="arc">{dots}</ol></div>'
+        # weeks that already have their own page in this course become links (seminar page preferred over quiz prep)
+        pages = {}
+        for x in sorted(seminars, key=lambda x: bool(x.get("prep")), reverse=True):
+            if x["course"] == s["course"] and x.get("date"): pages[str(x["date"])] = x["slug"]
+        dots = ""
+        for i, a in enumerate(arc):
+            state = "now" if i == nowi else ("past" if nowi >= 0 and i < nowi else "next")
+            inner = f'<span class="num">{E(str(a.get("week","")))}</span><span class="tp">{E(str(a.get("topic","")))}</span>'
+            slug = pages.get(str(a.get("date", "")))
+            if state == "now":
+                dots += f'<li class="now" aria-current="page" title="This seminar">{inner}<span class="here">You are here</span></li>'
+            elif slug:
+                dots += f'<li class="{state} has"><a href="../{slug}/index.html" title="Open: {E(str(a.get("topic","")))}">{inner}<span class="go">{"Revisit" if state == "past" else "Open"} →</span></a></li>'
+            else:
+                dots += f'<li class="{state}" title="{E(str(a.get("topic","")))}">{inner}</li>'
+        legend = '<p class="arc-key"><span class="k-has">Open →</span> week has its own page</p>'
+        arc_html = f'<div class="arc-wrap"><h3>Where this fits in the course</h3>{f"<p>{E(s["context"])}</p>" if s.get("context") else ""}<div class="arc-scroller"><button type="button" class="arc-btn prev" aria-label="Earlier weeks">‹</button><ol class="arc" tabindex="0" aria-label="Course weeks">{dots}</ol><button type="button" class="arc-btn next" aria-label="Later weeks">›</button></div>{legend}</div>'
     return f"""<section id="step-1" class="step">
 <h2><span class="n">1</span> At a glance <span class="hint">30 seconds</span></h2>
 <div class="glance">
