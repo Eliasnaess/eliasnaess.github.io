@@ -1,0 +1,70 @@
+course_arc:
+  - {week: 1, date: "2026-09-10", topic: "Buddhist Philosophy of Consciousness in its Historical Context", now: false}
+  - {week: 2, date: "2026-09-17", topic: "Consciousness as Dharma: Abhidharma Taxonomy in the Kośa", now: false}
+  - {week: 3, date: "2026-09-24", topic: "Sarvāstivāda Epistemology: Does the Eye See?", now: false}
+  - {week: 4, date: "2026-10-01", topic: "Sarvāstivāda Metaphysics: Temporality", now: false}
+  - {week: 5, date: "2026-10-08", topic: "The Yogācāra Refutation of Early Buddhist Realism", now: false}
+  - {week: 6, date: "2026-10-15", topic: "Early Chinese Yogācāra I: Paramārtha's Philosophy of Mind", now: false}
+  - {week: 7, date: "2026-10-29", topic: "Early Chinese Yogācāra II: Consciousness and Tathāgatagarbha", now: false}
+  - {week: 8, date: "2026-11-05", topic: "Later Chinese Yogācāra I: Redefining Consciousness", now: false}
+  - {week: 9, date: "2026-11-12", topic: "Later Chinese Yogācāra II: Intentional Structure of Consciousness", now: false}
+  - {week: 10, date: "2026-11-19", topic: "Reframing the Idealism Debate I: A Shared World", now: false}
+  - {week: 11, date: "2026-11-26", topic: "Reframing the Idealism Debate II: Buddhist Illusionism", now: false}
+  - {week: 12, date: "2026-12-03", topic: "Yogācāra in Modernity: Humanistic Buddhism", now: true}
+  - {week: 13, date: "2026-12-10", topic: "Yogācāra in Modernity: Gendering Buddhist Modernism", now: false}
+context: "Weeks 10 and 11 asked how a mind-only world can be shared and in what sense it is an illusion. The modernity weeks ask what follows for ethics and society. This week traces the Confucian challenge from Zhu Xi in the Song to the twentieth-century New Confucians, who first drew on Yogācāra and then dropped it, and ends with a Buddhist answer from a modern nun. Li's reading of Longlian also picks up her own week 10 paper on what bodhisattvas share with their audience, and week 13 continues with gender."
+brief:
+  key_questions:
+    - "Why did Confucians from Zhu Xi on think Buddhism could not ground an ethics of this-worldly life?"
+    - "Was Zhu Xi attacking a straw man, or what Buddhist practice actually presupposed?"
+    - "Why did the New Confucians, who started from Yogācāra, stop engaging with it after the war?"
+    - "Can a Buddhist ethics built on emptiness answer the charge of social disengagement?"
+  key_concepts:
+    - {term: "Selfishness (si 私)", def: "The Neo-Confucian charge, sharpened by Cheng Yi, that Buddhist striving for personal release from life and death is driven by fear and self-interest.", who: "Tiwald (2017), on Cheng Yi and Zhu Xi"}
+    - {term: "Ceaseless life generativity (sheng sheng)", def: "For Zhu Xi the content of li: all things belong to an interlocking whole in which life promotes life. Ethics requires attachment to this process, which Buddhism seeks to transcend.", who: "Tiwald (2017)"}
+    - {term: "Reverential attention (jing 敬)", def: "Zhu Xi's active mental discipline, sustained in everyday affairs, which he set against passive, inward Buddhist meditation and 'examining the heartmind'.", who: "Tiwald (2017)"}
+    - {term: "Panjiao (doctrinal classification)", def: "Ranking teachings in a scheme of increasing adequacy. Mou Zongsan placed Yogācāra below tathāgatagarbha ('True Mind') thought and Tiantai, the 'perfect teaching'.", who: "Clower (2014)"}
+    - {term: "Ressentiment", def: "Following Nietzsche, a chronically thwarted self-regard that turns into nay-saying against a dominating other; Clower uses it for New Confucian cultural nationalism directed at the West.", who: "Clower (2014)"}
+    - {term: "Meta-ethical pluralism", def: "The view that more than one morality can be justified; Li prefers 'pluralism' to 'relativism' (David Wong) to stress Longlian's appreciation of a plurality of worlds and moralities.", who: "Li (2024)"}
+    - {term: "Shared and individual karma", def: "A world is jointly enacted by beings with similar karma, while each still experiences their own retribution; for Longlian this grounds a social ontology of this-worldly life.", who: "Li (2024), on Longlian"}
+  takeaways:
+    - "Tiwald: Zhu Xi's critique is strongest where he targets what Buddhist practices presuppose and do, not their explicit doctrines: on salvation (selfishness, rejecting life generativity), mental discipline (passive, inward meditation) and emptiness (li without substance). It was a genuine dialogue, not a straw man."
+    - "Clower: Mou Zongsan studied Yogācāra carefully but treated it as a stepping-stone superseded by Tiantai, criticized seed theory for failing to ground universal liberation, and aimed through it at rivals and at Kant. Ressentiment toward the West meant India, and Yogācāra, 'did not matter'."
+    - "Li: Longlian, without blending Buddhism and Confucianism, gives each path its own morality: Confucian ethics for this-worldly life, monastic discipline for those seeking release, and the bodhisattva's return to guide others, with moral ambivalence resolved through compassion and intention."
+  cases:
+    - {name: "Cheng Yi on fear of life and death", reading: "Tiwald (2017)", detail: "Buddhism 'simply seeks to frighten people with its teachings about life and death'; even Chan, he says, 'comes down to' desire for personal benefit."}
+    - {name: "Mou Zongsan and Tang Junyi", reading: "Clower (2014)", detail: "Xiong Shili treated Yogācāra as the best of Buddhism; Mou demoted it to the second-poorest kind of Mahāyāna philosophy and Tang ranked it last, turning instead to Kant and Hegel."}
+    - {name: "Ah Q's 'spiritual victory'", reading: "Clower (2014)", detail: "Lu Xun's story illustrates ressentiment at its most ineffectual; Clower argues it can also be creative, producing whole cultural systems."}
+    - {name: "The monastic 'large family'", reading: "Li (2024)", detail: "Longlian recasts leaving home as moving from the small family of blood ties into the large family of dharma ties founded by the Buddha."}
+    - {name: "Killing one to save five hundred", reading: "Li (2024)", detail: "Longlian's example of moral ambivalence: a bodhisattva may, out of compassion and as a last resort, kill one person about to murder five hundred arhats-to-be, yet still admits violating the fundamental precepts."}
+  readings:
+    - {author: "Tiwald", year: 2017, title: "Zhu Xi's Critique of Buddhism: Selfishness, Salvation, and Self-Cultivation", pages: "122–155", one_line: "Reconstructs Zhu Xi's objections to Buddhist soteriology, meditation and emptiness as aimed at practice and presupposition."}
+    - {author: "Clower", year: 2014, title: "Chinese Ressentiment and Why New Confucians Stopped Caring about Yogācāra", pages: "377–412", one_line: "Mou Zongsan's philosophical verdict on Yogācāra, and the cultural-nationalist reasons it fell off the New Confucian agenda."}
+    - {author: "Li", year: 2024, title: "Meta-ethical Pluralism in Longlian's Socially Engaged Buddhism", pages: "144–189", one_line: "Reads the reformer nun Longlian's moral theory as Buddhist meta-ethical pluralism and an answer to the Confucian critique."}
+quiz:
+  - type: mc
+    q: "Tiwald argues that the usual method of assessing Zhu Xi's critique misses the point. Which method is that?"
+    options: ["Comparing Zhu's account with Buddhists' explicit doctrines", "Reading Zhu in light of Kant", "Focusing on his political memorials", "Treating him as a Buddhist"]
+    answer: 0
+    why: "Zhu was more interested in what Buddhist theories and practices presupposed and how they shaped practitioners than in their professed positions."
+  - type: mc
+    q: "For Zhu Xi, the content of li (pattern) is:"
+    options: ["Ceaseless life generativity (sheng sheng)", "Emptiness of self-nature", "The store consciousness", "Ritual propriety alone"]
+    answer: 0
+    why: "Against Buddhists who in his view take li to be empty, Zhu holds that li has substance, and its content is life production."
+  - type: mc
+    q: "Where did Mou Zongsan place Yogācāra in his panjiao?"
+    options: ["Below tathāgatagarbha thought and Tiantai", "At the summit of Buddhist philosophy", "Equal to Huayan and Tiantai", "Outside Buddhism altogether"]
+    answer: 0
+    why: "Mou saw Yogācāra as a stepping-stone: its 'True Mind' development in tathāgatagarbha thought was surpassed only by Tiantai's perfect teaching."
+  - type: mc
+    q: "How does Longlian place Confucian ethics in her moral theory?"
+    options: ["As the morality of this-worldly life, distinct from the bodhisattva path", "As a version of the bodhisattva's practice", "As incompatible with any Buddhist ethics", "As the highest of the three paths"]
+    answer: 0
+    why: "Unlike Taixu's and Ouyang's 'Buddhicized family', she avoids syncretism: Confucian ethics belongs to the this-worldly path, alongside the ten wholesome precepts."
+  - type: short
+    q: "Give Clower's two kinds of reason why New Confucians stopped caring about Yogācāra."
+    model: "Philosophical: Mou (and Tang) judged it already 'digested' and superseded by Huayan and Tiantai, and found seed theory unable to ground universal liberation. Emotional: their cultural nationalism was fuelled by ressentiment toward the West, so they sought to spar with Western philosophy (Kant, Hegel) rather than with 'an Indian has-been'."
+  - type: short
+    q: "Does Li's Longlian answer Zhu Xi's charge that Buddhists cannot have an ethics? Argue one way."
+    model: "Yes, in part: Longlian grounds morality in dependent-arising, treats agency as relational, gives this-worldly life its own morality and sends bodhisattvas back into the world, meeting the selfishness charge. Zhu might still object that her ultimate aim remains liberation from saṃsāra rather than participation in life generativity, so this-worldly ethics is only preparatory."
