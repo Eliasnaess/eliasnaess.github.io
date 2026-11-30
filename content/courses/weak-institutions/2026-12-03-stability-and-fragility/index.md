@@ -6,7 +6,7 @@ summary: Why do some rules last and others get torn up again and again, and is l
 labels:
   deep-dive-long: "How strong institutions destroy democracy · long"
   deep-dive-standard: "When formal rules clash with reality · standard"
-r2_audio_pending:
+r2_audio:
   deep-dive-long.mp3: 64
   deep-dive-standard.mp3: 25
 image_notes:
