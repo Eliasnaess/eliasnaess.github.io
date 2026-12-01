@@ -1,0 +1,73 @@
+course_arc:
+  - {week: 1, date: "2026-10-27", topic: "Recognizing Institutions", now: false}
+  - {week: 2, date: "2026-10-29", topic: "The Strength of Institutions", now: false}
+  - {week: 3, date: "2026-11-03", topic: "Institutional Weakness and Democracy", now: false}
+  - {week: 4, date: "2026-11-05", topic: "Institutional Weakness and Development", now: false}
+  - {week: 5, date: "2026-11-10", topic: "State Capacity", now: false}
+  - {week: 6, date: "2026-11-12", topic: "Society's Role in Building State Capacity", now: false}
+  - {week: 7, date: "2026-11-17", topic: "Delegation, Discretion, Ambiguity and Agency", now: false}
+  - {week: 8, date: "2026-11-19", topic: "Non-Compliance", now: false}
+  - {week: 9, date: "2026-11-24", topic: "Informal Institutions", now: false}
+  - {week: 10, date: "2026-11-26", topic: "Forbearance", now: false}
+  - {week: 11, date: "2026-12-01", topic: "Institutional Ambition", now: false}
+  - {week: 12, date: "2026-12-03", topic: "Institutional Stability and Fragility", now: false}
+  - {week: 13, date: "2026-12-08", topic: "Exogenous Institutional Strengthening", now: true}
+  - {week: 14, date: "2026-12-10", topic: "Endogenous Institutional Strengthening", now: false}
+  - {week: 15, date: "2026-12-15", topic: "In-class exam", now: false}
+context: "This class opens the course's last block: weak rules exist, so how do they become strong? Class 2 defined strength as enforcement plus stability, the middle classes looked for the causes of weakness, and last week asked whether some weakness is built in (aspirational laws, mimicry, Potemkin courts) and why rules break down. Today's readings look for the push that makes a rule bind from outside the rule itself: an international norm taken up by a movement, a dormant treaty clause woken by entrepreneurs, a central law enforced by local competition, and term limits that start to constrain presidents. It sets up Thursday's class on endogenous strengthening (10 December)."
+brief:
+  key_questions:
+    - "Why did prior consultation stay weak in Bolivia from 1991 to 2005 and then become strong, and what does political incorporation add to the cost of compliance versus violation?"
+    - "How can a rule that sat unused for decades suddenly become a central policy tool without any change to the rule's text?"
+    - "When a monitoring body has no power to sanction, what makes some governments comply with a law anyway?"
+    - "Are African term limits now binding, and is any of these cases of strengthening truly exogenous?"
+  key_concepts:
+    - {term: "Political incorporation", def: "The sustained and at least partially successful attempt by the state to legitimate and shape an institutionalized movement (via the bureaucracy, political parties or parastate organizations). Falleti argues the movement that mobilized for an institution must be incorporated during its regulation and implementation for the institution to become strong.", who: "Falleti (2020)"}
+    - {term: "Compliance and enforcement outcomes", def: "Falleti's two sequences. Society: an institution stays window dressing or aspirational if its backers don't seek real change, ends in reactive conflict if they are not incorporated, and is strong if they are. State: window dressing, aspirational right, forbearance, low capacity, or strong if the state has both will and capacity.", who: "Falleti (2020)"}
+    - {term: "Prior consultation", def: "The right of indigenous peoples to be consulted before extraction on their lands, from ILO Convention 169 (ratified by Bolivia in 1991). Made mandatory for hydrocarbons by Law 3058 in 2005 and carried out systematically from 2007.", who: "Falleti (2020)"}
+    - {term: "Institutional activation", def: "A mode of institutional change in which institutional entrepreneurs use dormant (rarely or never used) elements of existing institutions as resources in the coalitional work of challenging or defending an institutional settlement. It sits beside displacement, layering, drift and conversion, and is likely where veto players make outright displacement or conversion hard.", who: "Seidl & Lopes-Valença (2025)"}
+    - {term: "IPCEI clause", def: "The exemption from the state-aid ban for 'an important project of common European interest': Article 92(3)(b) EEC, then 87(3)(b) TEC, now 107(3)(b) TFEU. Born as a compromise between coalitions in the 1955–57 Treaty negotiations, kept narrow by DG COMP, and turned into a stand-alone instrument by the Commission's 2014 IPCEI communication.", who: "Seidl & Lopes-Valença (2025)"}
+    - {term: "Endogenous incentives from political competition", def: "Berliner's three mechanisms by which competitive local politics drives compliance without outside enforcement: electoral responsiveness, intraelite monitoring, and intertemporal benefits and costs (in competitive places, today's incumbents may lose power and will then want transparency tools to monitor those who rule).", who: "Berliner (2017)"}
+    - {term: "Institutionalization of political power", def: "Formal rules increasingly shaping how African leaders gain and leave office: voluntary resignation and electoral defeat replace coups and assassination, and fights over term limits move into legislatures and courts.", who: "Posner & Young (2007)"}
+  takeaways:
+    - "Falleti: strengthening is a multiphase sequence. Prior consultation was window dressing until the 2005 Hydrocarbons Law gave it teeth and MAS incorporated the indigenous movement; between 2007 and 2017 the Ministry of Hydrocarbons and Energy led fifty-eight consultations, and they kept happening even after President Morales complained that the time lost on consultations was 'the big weakness of our State'."
+    - "Seidl and Lopes-Valença: an old, ambiguous compromise can be institutional raw material. The IPCEI clause stayed dormant (activation was considered but not pursued in the 1980s); in 2013 DG ENTR, DG CNECT and DG RTD vetoed DG COMP's narrow plan during State Aid Modernisation, and with backing from member states and industry the clause became a stand-alone instrument in 2014."
+    - "Berliner: across 234 South African municipalities over ten years, more competitive councils were more likely to file their PAIA Section 32 reports, beyond the ANC versus opposition divide and controlling for capacity. Capacity matters (62.1% of the best-served municipalities complied at least once versus 22% of the worst), but it doesn't settle it."
+    - "Posner and Young: by 2000–2005 only 19% of African leaders left office by irregular means, and 9 of the 17 regular exits were voluntary resignations triggered by term limits. Of 18 presidents who reached their limit, 9 stepped down and 9 tried to amend the constitution (Chiluba, Muluzi and Obasanjo failed). But incumbents still win more than 85% of the time."
+  cases:
+    - {name: "Prior consultation over hydrocarbons in Bolivia", reading: "Falleti (2020)", detail: "ILO 169 ratified 1991 (Law 1257) with no regulation; the 2005 Hydrocarbons Law 3058 made consultation mandatory; from 2007, decrees and MAS's incorporation of indigenous organizations made it routine, with compensation funding schools, clinics and infrastructure."}
+    - {name: "Important Projects of Common European Interest", reading: "Seidl & Lopes-Valença (2025)", detail: "A Treaty of Rome state-aid exemption that DG COMP kept to 'a negligible number of cases'; after the High-Level Group on Key Enabling Technologies, the 2014 communication allowed aid up to first industrial deployment and up to 100% of eligible costs (microelectronics, batteries, hydrogen, health)."}
+    - {name: "South Africa's Promotion of Access to Information Act (2000)", reading: "Berliner (2017)", detail: "Praised as a model law, but the Human Rights Commission that monitors it has few resources and cannot sanction. The DA campaigns on transparency, so where it could take power, ANC councils have reason to comply too."}
+    - {name: "Obasanjo's third-term bid", reading: "Posner & Young (2007)", detail: "In May 2006 Nigeria's Senate rejected the constitutional amendment that would have let Obasanjo run again, and the fight was settled in the Senate chamber rather than by force."}
+  readings:
+    - {author: "Falleti", year: 2020, title: "Social Origins of Institutional Strength: Prior Consultation over Extraction of Hydrocarbons in Bolivia", pages: "253–276", one_line: "Strengthening needs the political incorporation of the movement that fought for the institution, not just higher costs of violation."}
+    - {author: "Seidl & Lopes-Valença", year: 2025, title: "Waking a Dormant Legal Resource: Institutional Activation and the Origins of Important Projects of Common European Interest", pages: "JCMS 64(4): 1359–1381", one_line: "Institutional activation: entrepreneurs wake a dormant Treaty clause when veto players block other routes to change."}
+    - {author: "Berliner", year: 2017, title: "Sunlight or Window Dressing? Local Government Compliance with South Africa's Promotion of Access to Information Act", pages: "Governance 30(4)", one_line: "Local political competition creates endogenous incentives to comply where outside enforcement is weak."}
+    - {author: "Posner & Young", year: 2007, title: "The Institutionalization of Political Power in Africa", pages: "Journal of Democracy 18(3)", one_line: "Formal rules on executive power now bind more often in Africa, though incumbents still almost always win."}
+quiz:
+  - type: mc
+    q: "In Falleti's sequence, what turns a civil-society-backed institution from reactive conflict into a strong institution?"
+    options: ["Political incorporation of the mobilized social actors during regulation and implementation", "Ratification of the international convention", "A higher cost of violation than of compliance alone", "A national framework law on the institution"]
+    answer: 0
+    why: "Ratification (1991) left prior consultation weak, and Bolivia never passed a national framework law. Falleti argues costs matter but are not enough: incorporation of the movement that demanded the institution is what made it strong after 2007."
+  - type: mc
+    q: "Which mode of change best describes the 2014 IPCEI communication, according to Seidl and Lopes-Valença?"
+    options: ["Activation: a dormant Treaty clause used as a resource by entrepreneurs", "Layering: a new rule added on top of the state-aid regime", "Drift: an unchanged rule whose impact shifted with the environment", "Displacement: the state-aid ban replaced by industrial policy"]
+    answer: 0
+    why: "The clause existed since 1957 but was rarely used; a coalition of DGs, member states and industry used it as raw material for a stand-alone instrument without amending the Treaty."
+  - type: mc
+    q: "What does Berliner use as his main measure of compliance with PAIA?"
+    options: ["Whether a municipality filed its Section 32 report to the Human Rights Commission", "The share of information requests answered on time", "Sanctions imposed by the Human Rights Commission", "Citizen surveys on transparency"]
+    answer: 0
+    why: "He argues Section 32 reporting is a meaningful proxy for broader compliance; the Commission has no power to sanction."
+  - type: mc
+    q: "Between 2000 and 2005, how did Posner and Young find most African leaders leaving office?"
+    options: ["Voluntary resignation, mostly triggered by term limits", "Coups and assassinations", "Electoral defeat", "Natural death"]
+    answer: 0
+    why: "Irregular exits fell to 19%; voluntary resignation became the modal exit, with term limits behind 9 of the 17 cases."
+  - type: short
+    q: "Is any of the four cases of strengthening truly exogenous? Pick two and argue."
+    model: "Each has an outside trigger but an inside engine. Falleti: the norm comes from the ILO, but it binds only after the indigenous movement is incorporated through MAS. Seidl and Lopes-Valença: the clause is old and the push came partly from industry and member states, but the decisive move was inside the Commission (three DGs vetoing DG COMP). Berliner: the law comes from the centre, yet compliance comes from local competition. Posner and Young: constitutions were rewritten after 1990 under outside pressure, but term limits bite through legislatures, ruling-party splits and civil society. A good answer says 'exogenous' fits the origin of the rule better than the source of its strength, and links this to Thursday's class on endogenous strengthening."
+  - type: short
+    q: "Use Levitsky and Murillo's activation of window-dressing rules or Htun and Jensenius's aspirational laws to explain one of today's cases."
+    model: "Htun and Jensenius: aspirational laws work as goalposts that movements can later claim. Prior consultation fits: weak on paper in 1991, a tool the indigenous movement used until incorporation made it routine. Levitsky and Murillo: rules adopted as window dressing can be activated when power shifts. Berliner's PAIA fits: a model law that bites where competition gives local actors a reason to use it. The IPCEI clause is a third version: a hortatory compromise reawakened by new coalitions."
