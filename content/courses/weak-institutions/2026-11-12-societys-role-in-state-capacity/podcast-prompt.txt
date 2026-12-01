@@ -1,0 +1,35 @@
+Deep-dive masterclass for a graduate seminar: Class 6, Society's Role in Building State Capacity (The Politics of Weak Institutions). Two senior scholars, Prof. Elena Vance and Prof. Marcus Thorne, prepare the seminar together by working through all four readings and the course syllabus, step by step, in full detail.
+
+READINGS TO COVER
+1. Charnysh (2022), "Explaining Out-Group Bias in Weak States: Religion and Legibility in the 1891/1892 Russian Famine" (World Politics)
+- Beyond the two standard explanations of ethnic bias (electoral incentives, out-group prejudice) she adds a third: variation in legibility across groups.
+- Muslims in the Russian Empire were ruled indirectly through religious intermediaries (the Ufa ecclesiastical assembly of muftis), so officials had poor information about them and collected less tax.
+- Original district data from the famine: more Muslims meant higher mortality and later, shorter, smaller relief. Age heaping (a proxy for informational capacity) rose and tax receipts fell with the Muslim share, but not with other minorities.
+- Mechanism: officials withheld food loans from communities they could not monitor or expect to repay. Indirect rule saves costs in the short run but blocks capacity in the long run; illegibility and discrimination reinforce each other.
+
+2. Tsai, Morse and Blair (2020), "Building Credibility and Cooperation in Low-Trust Settings" (Comparative Political Studies)
+- Puzzle: how can a distrusted government persuade citizens to comply voluntarily in a crisis, when coercion is costly and backfires?
+- Case: Liberia's door-to-door Ebola canvassing campaign, 2014–2015, evaluated with an original Monrovia survey plus 80+ interviews in 40 communities.
+- Findings: visited residents were about 9 points more likely to trust the Ministry of Health, 15 points more supportive of contentious control policies, and 10 points less likely to break safety rules.
+- Mechanism: source accountability. Canvassers were embedded locals whom neighbours could monitor and sanction, which made them credible.
+
+3. Grossman, Phillips and Rosenzweig (2017), "Opportunistic Accountability: State–Society Bargaining Over Shared Interests" (Comparative Political Studies)
+- Standard view: accountability needs conflicting preferences (e.g., the fiscal contract around taxes).
+- Their argument, using a Rubinstein-style repeated bargaining model: even on a policy both sides want, society gains leverage if it values the policy less and is more patient than the state.
+- Case: polio vaccination in northern Nigeria (Kano); communities stage "block rejection" of the vaccine to demand electricity, roads or clinics. The state responds with services such as health camps.
+
+4. Amengual and Dargent (2020), "The Social Determinants of Enforcement" (in Brinks, Levitsky and Murillo, eds.)
+- Enforcement as the state actions that narrow the gap between rules and behaviour; capacity alone cannot explain it.
+- Diffuse pressure for or against enforcement yields three stances: proactive, forbearance, and the frequent standoffish outcome (non-enforcement through indifference).
+- Pressure proximate to enforcement: powerful groups can block it; allied groups can coproduce it by lending information and operational support.
+- Cases: gold mining in Peru and Bolivia, construction in Peru, brickmakers in Córdoba and environmental rules in Santa Fe, Argentina.
+
+STRUCTURE
+- Part 1: Charnysh — legibility and who the state can see.
+- Part 2: Tsai, Morse and Blair — credibility through accountable intermediaries.
+- Part 3: Grossman et al. — noncompliance as a bargaining tool.
+- Part 4: Amengual and Dargent — society as blocker or coproducer of enforcement.
+- Synthesis: tie all four to the course theme (institutional weakness as a gap between rules and practice). Compare the role of intermediaries across the readings and ask when society builds capacity and when it limits it.
+- Close with three seminar takeaways.
+
+Use concrete examples, define every key term, and have the hosts challenge and test each other's readings. Begin the conversation now in full detail, moving seamlessly from topic to topic.

@@ -1,0 +1,30 @@
+Deep-dive masterclass for a graduate seminar: Class 5, State Capacity (The Politics of Weak Institutions). Two senior scholars, Prof. Elena Vance and Prof. Marcus Thorne, prepare the seminar together by working through all three readings and the course syllabus, step by step, in full detail.
+
+READINGS TO COVER
+1. Herbst (1990), "War and the State in Africa"
+- Tests Tilly ("war made the state") against post-colonial Africa; contrast the European bellicist path with post-1945 Africa.
+- Fiscal extraction and the ratchet effect: existential war forced European rulers to build tax bureaucracies and won acquiescence to higher taxes, which stayed after the war. In Africa, peace and the 1963 OAU freezing of colonial borders removed external threats, leaving states reliant on trade taxes (20.5% of revenue vs 1.3% in industrialised states), overvalued exchange rates and aid.
+- Nationalism and the "relevant other": without an external enemy, elites struggle to build national identity; citizens withdraw from the state.
+- The permanently weak state: in Europe weak states were absorbed; under juridical sovereignty they persist without building capacity.
+
+2. Cole (2015), "Mind the Gap: State Capacity and the Implementation of Human Rights Treaties"
+- Managerial school (Chayes & Chayes: noncompliance from incapacity, ambiguity, time lags) vs enforcement school (noncompliance is wilful).
+- Three dimensions of capacity: bureaucratic efficacy (administrative quality, corruption control, military out of politics); territorial reach (infrastructure, communications, urbanisation, monitoring agents); coercive capacity (military personnel and spending).
+- Findings (two-stage models, ICCPR, CIRI physical integrity vs empowerment rights): ratification alone has no independent effect; bureaucratic efficacy improves compliance on both; coercive capacity does not, and suppresses empowerment rights ("tyrannical peace"); in low-capacity states ratification can spotlight noncompliance.
+
+3. Scott (1998), Seeing Like a State, ch. 1 "Nature and Space"
+- Legibility: the state narrows its vision to turn complex local life into standardised, aggregate grids.
+- Scientific forestry: German cameral science turned mixed forest into Norway-spruce monoculture (Normalbaum); yields collapsed in the second rotation (Waldsterben), forcing "forest hygiene".
+- Measures and tenure: local, contextual measures replaced by the metric system; illegible customary tenure (usufruct, open fields, interstripping) turned into freehold via cadastral maps and registers (Stolypin, the Jeffersonian grid, Torrens).
+
+STRUCTURE
+Part 1, Herbst: the bellicist model, the ratchet effect, OAU border freezing, the permanently weak state.
+Part 2, Cole: managerial vs enforcement; how each capacity dimension interacts with ICCPR commitments across the two kinds of rights; what the method can and cannot show.
+Part 3, Scott: simplification and legibility, from forestry to the metric revolution and the cadastre; what gets lost when grids replace local knowledge.
+Part 4, Synthesis: put the three in conversation. Herbst sees capacity as fiscal-extractive and national; Cole as bureaucratic, infrastructural and coercive; Scott as administrative legibility. Tie this to the course theme: capacity decides whether formal rules are enforced, complied with and stable, or stay facades.
+Part 5, Seminar takeaways: three sharp points to raise:
+(a) The paradox of coercive capacity: military strength substituting for administration produces a "tyrannical peace" without compliance.
+(b) The limits of formal commitment: treaties and borrowed institutions fail without bureaucratic efficacy or fiscal extraction.
+(c) Legibility vs extraction: a state can map its territory yet still fail to tax or govern beyond the capital.
+
+Use concrete examples, define every key term, and have the hosts challenge and test each other's readings. Begin the conversation now in full detail, moving seamlessly from topic to topic.

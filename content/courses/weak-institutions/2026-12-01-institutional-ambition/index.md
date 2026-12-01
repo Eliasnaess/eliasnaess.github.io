@@ -8,7 +8,6 @@ labels:
   deep-dive-standard: "Why politicians design laws to fail · standard"
 r2_audio:
   deep-dive-long.mp3: 35
-r2_audio_pending:
   deep-dive-standard.mp3: 21
 image_notes:
   infographic-1: "Typos: 'Potentkin', 'neutralice', 'oveoeme', 'hot on' (bet on), 'wherees'. 'Short forms' should read short terms: Brinks and Blass count renewable terms under eight years as a poison pill."

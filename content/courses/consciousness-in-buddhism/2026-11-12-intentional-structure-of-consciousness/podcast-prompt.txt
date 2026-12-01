@@ -1,0 +1,22 @@
+Conduct an academically rigorous, pedagogically rich Deep Dive that prepares a graduate student to discuss Week 9 of Consciousness in Buddhism: "Later Chinese Yogācāra II: The intentional structure of consciousness." Ground everything in the two focus readings and use the other sources only to place them in the course arc (Week 5 Vasubandhu's Thirty Verses; Week 8 the store consciousness; next, Weeks 10–11 on a shared world and the idealism debate).
+
+FOCUS READINGS
+1. Xuanzang, Demonstration of Consciousness-Only (Cheng Weishi Lun, Cook trans.): pp. 68–74 (five universal mental activities of the ālaya; its indifferent feeling; morally indeterminate and unveiled; Nanda vs Dharmapāla on "the same"), pp. 113–114 and 123–132 (manas: name, supports, object, four passions), pp. 153–157 (the six sense consciousnesses).
+2. Tao Jiang (2006), "Ālayavijñāna in the Cheng Weishi Lun: A Buddhist Theory of the Subliminal Mind," pp. 48–86.
+
+DISCUSSION PILLARS
+1. Jiang's question. Buddhists reject identity, so how is continuity explained without it? Identity is continuity misidentified. Lay out the three historical models of continuity (Sarvāstivāda: changing properties of an unchanging substance; Sautrāntika: immediate contiguity; a present that holds past and future) and show how Xuanzang adopts and modifies all three.
+2. The structure of consciousness (bhāga theory). Perceived aspect (nimittabhāga, 相分) and perceiving aspect (darśanabhāga, 見分), both grounded in the self-corroboratory aspect (svasaṃvittibhāga, 自證分), needed for memory. Why consciousness is "formed" (sākāra), contrasted with the Nyāya realists' formless consciousness; what this explains (dreams, misperception, the private object) and what it leaves open (a shared world). Mention the fourfold division from the fuller CWSL only briefly; Jiang works with three.
+3. Qualified metaphysical idealism. External dharmas and ātman are neither affirmed nor denied; they "cannot be ascertained" and add nothing to explaining cognition. The sense of externality is produced later by manovijñāna (dream example).
+4. Seeds and causality. Bīja as real potentials, not mere names (against Sthiramati); the six characteristics of seeds; cause and effect simultaneous between seed and dharma but successive between seed and seed, so causality becomes grounding (the potential grounds the actual). The ālaya as "neither permanent nor impermanent," flowing "like a torrent."
+5. The four conditions and the intentional-vs-causal tension. Hetu-, samanantara-, ālambana- and adhipati-pratyaya. Close vs remote object (qin/shu ālambanapratyaya): Jiang's key point that Xuanzang wavers between intentional analysis (consciousness is of an object) and causal explanation (consciousness is caused by an object), and privileges the intentional. Universal vs private seeds: the shared receptacle world, other bodies and other minds, and Jiang's reading that the commonness is only apparent ("many lamps, one light").
+6. Manas and the self. Why the seventh consciousness is called manas (karmadhāraya vs tatpuruṣa naming of manovijñāna); its supports; the debate on its object (Nanda, Citrabhānu, Sthiramati, then Dharmapāla: only the seeing part of the ālaya, a homogeneous stream mistaken for a constant self); the four passions (self-delusion, self-view, self-conceit, self-love). Link back to pp. 68–74: the ālaya has only indifferent feeling, which is why it can be grasped as an unchanging self.
+7. The six consciousnesses. Named by organ and by object; perception of objects as their nature; good, bad or indeterminate, and the argument that the three moral natures can co-occur (hearing a sound in samādhi). Note the dialectical method: positions are tested against Nanda, Sthiramati and others before Dharmapāla's view is adopted.
+
+ASSESSMENT
+Give Jiang's verdict (Xuanzang largely succeeds in explaining the self as a subliminal continuum) and his criticism (declaring that ātman does not exist breaks the suspension of judgment). Note the bridge to Freud and Jung that Jiang sets up for later chapters.
+
+CLOSE
+End with three high-yield takeaways and three sharp seminar questions that link Xuanzang's analysis to Jiang's reading, with special attention to the intentional structure of consciousness and to the shared world that Week 10 takes up.
+
+Define every Sanskrit and Chinese term at first use, use concrete examples, and have the hosts challenge and test each other's readings. Begin the conversation now in full detail, moving seamlessly from topic to topic.
