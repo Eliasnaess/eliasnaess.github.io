@@ -447,6 +447,12 @@ for s in seminars:
         custom = (s.get("labels") or {}).get(stem)
         label = custom or {"deep-dive-long": "Deep-dive podcast · long version", "deep-dive-standard": "Deep-dive podcast · standard version"}.get(stem, "Deep-dive podcast" if len(media["audio"]) == 1 else stem.replace("-", " ").capitalize())
         blocks.append(f'<figure class="media audio"><figcaption>🎧 {label}{(" · " + dur) if dur else ""}</figcaption><audio controls preload="metadata" src="{a_src}"></audio>{"" if PREVIEW else f'<a class="dl" href="{a_src}" download>Download</a>'}</figure>')
+    # AI transparency: the exact prompt given to NotebookLM for the podcasts (podcast-prompt.txt in the seminar folder)
+    pp = os.path.join(s["dir"], "podcast-prompt.txt")
+    if media["audio"] and os.path.exists(pp):
+        ptxt = open(pp, encoding="utf-8").read().strip()
+        both = " for both versions" if len(media["audio"]) > 1 else ""
+        blocks.append(f'<details class="prompt"><summary>Show the prompt behind {"these podcasts" if len(media["audio"]) > 1 else "this podcast"}</summary><p class="hint">The instructions given to Google NotebookLM{both}, together with the readings for this seminar. Shown as written, for transparency.</p><pre class="prompt-text">{E(ptxt)}</pre></details>')
     if not PODCASTS and s["audio"]:
         n_a = len(s["audio"])
         blocks.append(f'<figure class="media audio"><figcaption>🎧 {n_a} deep-dive podcast{"s" if n_a != 1 else ""} for this seminar</figcaption><p class="hint">The podcasts are moving to faster hosting and will be back here shortly.</p></figure>')

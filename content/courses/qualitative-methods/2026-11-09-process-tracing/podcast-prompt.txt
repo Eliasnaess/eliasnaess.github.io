@@ -1,0 +1,50 @@
+Act as a world-class Qualitative Methods Professor delivering a comprehensive, deep-dive pedagogical masterclass on Week 3: Process Tracing (Within-Case Methods) in Political Science.
+
+Generate a continuous, highly detailed, step-by-step instructional narrative formatted as an engaging dialogue between two senior qualitative methodologists (Professor Vance and Dr. Ellis). They are thoroughly preparing a graduate seminar on Process Tracing by synthesizing all three required readings.
+
+DO NOT stop to ask me questions or wait for user input. Deliver a complete, self-contained, end-to-end discussion that covers the following readings and concepts comprehensively:
+
+---
+
+### REQUIRED CURRICULUM & READINGS TO COVER:
+
+1. Derek Beach & Rasmus Brun Pedersen (2013) – "Process-Tracing Methods: Foundations and Guidelines":
+   - The 3 distinct variants of Process Tracing:
+     a) Theory-Testing (deductive, theory-centric: testing if a generalizable mechanism connects X and Y in a typical or least-likely case).
+     b) Theory-Building (inductive, theory-centric: inferring a generalizable mechanism from empirical evidence in a typical or deviant case).
+     c) Explaining-Outcome (case-centric, abductive/iterative: crafting a minimally sufficient explanation for a specific historical outcome using eclectic/composite mechanisms, including non-systematic events).
+   - Ontological and Epistemological Foundations:
+     - Mechanismic and deterministic ontology of causality (transmission of causal forces through interlocking parts composed of entities engaging in activities).
+     - Parts as INUS conditions (Insufficient but Necessary parts of an Unnecessary but Sufficient condition).
+     - Bayesian logic of within-case inference (updating confidence in a hypothesis given diagnostic evidence) vs. frequentist/cross-case logics based on Data-Set Observations (DSOs).
+   - Case Selection: Typical cases (on-line), Least-Likely (Sinatra inference), and Most-Likely cases.
+
+2. David Collier (2011) – "Understanding Process Tracing":
+   - Causal Process Observations (CPOs) vs. Data-Set Observations (DSOs).
+   - The role of careful Description (snapshots over time) and Sequence (temporal trajectory) as foundations for causal inference.
+   - The 4 Empirical Tests for evaluating diagnostic evidence (defined by Certainty/Disconfirmatory power and Uniqueness/Confirmatory power):
+     a) Straw-in-the-Wind (Low Certainty, Low Uniqueness): Neither necessary nor sufficient.
+     b) Hoop Test (High Certainty, Low Uniqueness): Necessary, not sufficient — failing eliminates the hypothesis.
+     c) Smoking-Gun Test (Low Certainty, High Uniqueness): Sufficient, not necessary — passing confirms the hypothesis.
+     d) Doubly Decisive Test (High Certainty, High Uniqueness): Necessary and sufficient — confirms target hypothesis while eliminating rival explanations (often built via method of elimination).
+
+3. Regina Bateson (2022) – "Voting for a Killer: Efraín Ríos Montt's Return to Politics in Democratic Guatemala":
+   - The Empirical Puzzle: How former military dictator Efraín Ríos Montt (responsible for ~75,000 state killings/genocide in 1982–83) won broad democratic support and swept the 1999 elections with his party, the FRG.
+   - Deductive Process Tracing testing 5 competing hypotheses:
+     1. Violence & Coercion -> Disconfirmed via Hoop Test (1990s elections were peaceful; 2003 "Black Thursday" violence backfired late).
+     2. Military Support & Civil Patrols (ex-PACs) -> Disconfirmed via Hoop Test (military high command distrusted him; ex-PACs only mobilized late in 2000–03 for cash payouts and turned hostile when unpaid).
+     3. Authoritarian Successor Party (ASP) Brand -> Disconfirmed via Hoop Test (Guatemala is a volatile "party non-system"; FRG lacked institutional brand beyond his persona).
+     4. Evangelical Religious Bloc -> Disconfirmed via Hoop Test (evangelical leaders opposed him; Protestants did not vote as a bloc, and majority of FRG voters were Catholic).
+     5. Populism & Crisis of Representation -> Confirmed as minimally sufficient / smoking-gun explanation (Ríos Montt framed himself as an anti-establishment outsider promising law and order and protecting "the people" against corrupt elites).
+   - Within-Case Leverage: Longitudinal and cross-sectional comparisons (comparing Ríos Montt over time, against other military officers like Benedicto Lucas García and Mejía Víctores, and against civilian candidates like Portillo).
+
+---
+
+### DIALOGUE STRUCTURE & PRESENTATION RULES:
+
+1. Section 1: Methodological Foundations (Beach & Pedersen) – Deep dive into the 3 variants, mechanismic ontology (entities + activities), INUS logic, Bayesian updating, and why standard regression logic fails within a single case.
+2. Section 2: Inferential Tools & Evidence Tests (Collier) – Detailed breakdown of CPOs vs. DSOs, descriptive inference snapshots, and how the 4 evidence tests operate in practice.
+3. Section 3: Empirical Masterclass (Bateson 2022) – Walk through Bateson's study step-by-step. Show exactly how she uses Collier's evidence tests and Beach & Pedersen's explaining-outcome/theory-testing logic to systematically eliminate 4 rival hypotheses and establish populism as the key mechanism.
+4. Section 4: Seminar Strategy & High-Yield Key Takeaways – Conclude with 3 concrete methodological contributions to raise during class discussion.
+
+Begin the conversation now in full detail, moving seamlessly from topic to topic without asking any questions.

@@ -1,0 +1,72 @@
+course_arc:
+  - {week: 1, date: "2026-10-27", topic: "Recognizing Institutions", now: false}
+  - {week: 2, date: "2026-10-29", topic: "The Strength of Institutions", now: false}
+  - {week: 3, date: "2026-11-03", topic: "Institutional Weakness and Democracy", now: false}
+  - {week: 4, date: "2026-11-05", topic: "Institutional Weakness and Development", now: false}
+  - {week: 5, date: "2026-11-10", topic: "State Capacity", now: false}
+  - {week: 6, date: "2026-11-12", topic: "Society's Role in Building State Capacity", now: false}
+  - {week: 7, date: "2026-11-17", topic: "Delegation, Discretion, Ambiguity and Agency", now: false}
+  - {week: 8, date: "2026-11-19", topic: "Non-Compliance", now: false}
+  - {week: 9, date: "2026-11-24", topic: "Informal Institutions", now: false}
+  - {week: 10, date: "2026-11-26", topic: "Forbearance", now: false}
+  - {week: 11, date: "2026-12-01", topic: "Institutional Ambition", now: true}
+  - {week: 12, date: "2026-12-03", topic: "Institutional Stability and Fragility", now: false}
+  - {week: 13, date: "2026-12-08", topic: "Exogenous Institutional Strengthening", now: false}
+  - {week: 14, date: "2026-12-10", topic: "Endogenous Institutional Strengthening", now: false}
+  - {week: 15, date: "2026-12-15", topic: "In-class exam", now: false}
+context: "This class closes the course's middle block on why institutions are weak. Class 2 defined strength as enforcement plus stability, and the classes since then have looked for causes of weakness in state capacity, discretion, non-compliance, informal rules and forbearance. Today the question turns back on the rule itself: sometimes the gap between paper and practice was built in, either because the law aims far ahead of society or because it was only ever meant to look good. It sets up Thursday's class on institutional stability and fragility (3 December) and the two classes on strengthening (8 and 10 December)."
+brief:
+  key_questions:
+    - "When a law is not followed, how can we tell whether it is failing, a façade, or a long-term bet on social change?"
+    - "Why would governments adopt rules that they, or society, are not ready to enforce?"
+    - "What in the environment of state organizations makes looking capable a better survival strategy than becoming capable?"
+    - "Should we judge an institution by the goals outsiders assume it has, or by how its designers meant it to work?"
+  key_concepts:
+    - {term: "Aspirational rights", def: "Rights that project a vision of a future, more egalitarian social order and confront entrenched norms. They are enforceable in principle, but the gap between law and practice exists at their origin, so they are weak institutions by construction and work as goalposts for social change.", who: "Htun & Jensenius (2020)"}
+    - {term: "Noncompliance from above and below", def: "Brinks, Levitsky and Murillo's distinction, applied to Mexico's 2007 violence-against-women law: officials who choose not to act (above) and violators, victims and citizens who do not comply or report (below).", who: "Htun & Jensenius (2020)"}
+    - {term: "Sticky social norms", def: "Internalized beliefs and practices, such as treating intimate partner violence as a private family matter, that drive noncompliance even when people know the law. Not just strategic choice or principled disobedience.", who: "Htun & Jensenius (2020)"}
+    - {term: "Isomorphic mimicry", def: "Adopting the forms of successful organizations (laws, structures, budget documents, trainings) so that 'looks like' substitutes for 'does'. It secures legitimacy and resources without improving performance.", who: "Andrews, Pritchett & Woolcock (2017)"}
+    - {term: "Capability trap and successful failure", def: "State organizations that keep failing year after year while keeping the appearance, legitimacy and benefits of capability. It thrives in ecosystems that are closed to novelty and judge novelty by agenda conformity rather than functionality.", who: "Andrews, Pritchett & Woolcock (2017)"}
+    - {term: "Signaling and engine-room features", def: "Signaling features are the visible, internationally recognized markers of a strong court (a constitutional court, an explicit guarantee of independence, an individual rights action such as amparo, a judicial council, terms longer than the executive's). Engine-room features are the less visible rules that actually decide how the court operates.", who: "Brinks & Blass (n.d.)"}
+    - {term: "Poison pills and Potemkin courts", def: "Engine-room rules that cripple a court despite its façade: unilateral executive appointment or removal, short renewable terms (under eight years), supermajority requirements to strike down a law, and limits on access or authority. A Potemkin court has at least four signaling features plus one or more poison pills.", who: "Brinks & Blass (n.d.)"}
+  takeaways:
+    - "Htun and Jensenius: Mexico's violence-against-women law is weak because it confronts sticky norms. More than 20% of surveyed women agree a wife should obey her husband and 25% that violence is a family matter, and only 15.3% of women who suffered physical abuse in the past year reported it. They argue we may need to wait decades to see the effects."
+    - "Andrews, Pritchett and Woolcock: isomorphic mimicry is a technique of successful failure. Where the ecosystem is closed and rewards agenda conformity (often with donors as the vector of 'best practice'), the usual fixes of training, reform, better evidence and forcing compliance will fail."
+    - "Brinks and Blass: some weakness is designed in. Across 75 Latin American high courts (1975–2009), the share with signaling features rose from 10% to 74%, but half of those also carry poison pills, so 37% of courts were Potemkin courts by 2009."
+    - "Together: before calling an institution weak, ask what it was meant to do and for whom. The same gap between rule and practice can be a stake in future change, a performance for outsiders, or a deliberate check on power."
+  cases:
+    - {name: "Mexico's 2007 General Law on Women's Access to a Life Free of Violence", reading: "Htun & Jensenius (2020)", detail: "ENDIREH 2011 survey of more than 150,000 women: 7% report physical abuse in the past year, few report it, and some who did say officials did nothing or humiliated them. The law is weaker for some groups of women than for others."}
+    - {name: "Mozambique's public financial management", reading: "Andrews, Pritchett & Woolcock (2017)", detail: "Rated among the strongest PFM systems in Africa by donor criteria; scores B de jure but C de facto, with exemplary budget documents and opaque execution."}
+    - {name: "Uganda's anti-corruption laws", reading: "Andrews, Pritchett & Woolcock (2017)", detail: "Rated 99/100 on paper, yet with the largest gap between law and practice; the UK cancelled a loan over corruption the day the authors arrived in Kampala in 2013."}
+    - {name: "Peru's constitutional tribunal", reading: "Brinks & Blass (n.d.)", detail: "The 1979 constitution created a Spanish-style tribunal, but implementing law required six of nine votes to strike a law down; Fujimori later made appointments look more independent while raising the bar to five of seven, giving his appointees a veto."}
+  readings:
+    - {author: "Htun & Jensenius", year: 2020, title: "Aspirational Laws as Weak Institutions: Legislation to Combat Violence against Women in Mexico", pages: "141–160", one_line: "Laws that aim ahead of society are weak by construction; survey evidence of sticky norms and noncompliance from above and below."}
+    - {author: "Andrews, Pritchett & Woolcock", year: 2017, title: "Looking Like a State: The Seduction of Isomorphic Mimicry", pages: "ch. 2", one_line: "Why closed, agenda-conforming ecosystems make mimicry an optimal strategy and lock states into capability traps."}
+    - {author: "Brinks & Blass", year: "n.d.", title: "Beyond the Façade: Institutional Engineering and Potemkin Courts in Latin America, 1975–2009", pages: "manuscript", one_line: "Signaling, engine-room and poison-pill features; Potemkin courts spread with international reform pressure."}
+quiz:
+  - type: mc
+    q: "What makes a right 'aspirational' in Htun and Jensenius's sense?"
+    options: ["It projects a future social order and confronts entrenched norms", "It cannot be enforced in court", "It is a social or economic right rather than a civil one", "It was imposed by international donors"]
+    answer: 0
+    why: "They explicitly reject the aspirational/justiciable and negative/positive distinctions: aspirational rights can be enforced in theory, but they describe a reality with different social norms."
+  - type: mc
+    q: "According to Andrews, Pritchett and Woolcock, which ecosystem makes isomorphic mimicry most attractive?"
+    options: ["Closed to novelty and evaluating novelty by agenda conformity", "Open to novelty and evaluating by functionality", "Open to novelty and evaluating by agenda conformity", "Closed to novelty and evaluating by functionality"]
+    answer: 0
+    why: "Monopoly-like public organizations face no new entrants, and when novelty is judged by conformity to global agendas rather than results, looking like a modern state pays."
+  - type: mc
+    q: "Which of these is a poison pill rather than a signaling feature in Brinks and Blass's framework?"
+    options: ["A supermajority requirement to declare a law unconstitutional", "A judicial council", "An individual cause of action such as amparo", "An explicit guarantee of judicial independence"]
+    answer: 0
+    why: "The other three are among the five signaling features of the international model; a supermajority rule lets a minority of justices block any finding of unconstitutionality."
+  - type: mc
+    q: "By 2009, what share of Latin American high courts did Brinks and Blass classify as Potemkin courts?"
+    options: ["37%", "10%", "74%", "67%"]
+    answer: 0
+    why: "74% had the signaling features by 2009, and half of those also had poison pills. 10% is the signaling share in 1975; 67% is the share with poison pills over the whole period."
+  - type: short
+    q: "Pick one unenforced rule and argue whether it is an aspirational law, isomorphic mimicry or a Potemkin institution. What evidence would tell them apart?"
+    model: "Look at who pushed the rule and what its designers controlled. An aspirational law is pushed by movements and gives them a tool; evidence: activists use it, compliance rises where beliefs change (as Htun and Jensenius find for women whose views match the law). Mimicry is adopted for external legitimacy; evidence: form copied from a template, success measured by adoption, no performance data. A Potemkin institution has visible strong features plus engine-room rules that let incumbents control it; evidence: poison pills such as unilateral removal, short terms or supermajorities written in at the same time as the façade."
+  - type: short
+    q: "Does Htun and Jensenius's argument let governments off the hook for weak enforcement? Use the other two readings to push back or defend them."
+    model: "Defend: they show noncompliance from below is rooted in norms, not just state choices, and that rights can legitimize movements over decades. Push back: their own data show officials doing nothing or humiliating victims (noncompliance from above), and Andrews et al. warn that celebrating a law on paper is exactly how successful failure persists; Brinks and Blass suggest asking whether weak enforcement was designed in. A balanced answer: the aspirational frame explains slow change in norms, but it should not excuse official inaction that the state could fix now."

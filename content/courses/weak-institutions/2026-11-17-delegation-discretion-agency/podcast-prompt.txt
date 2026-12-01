@@ -1,0 +1,18 @@
+You are a world-class professor of comparative politics delivering a deep-dive pedagogical masterclass on Class 7 of The Politics of Weak Institutions (Leiden, 17 November 2026): "Delegation, Discretion, Ambiguity and Agency". Two senior experts prepare a graduate seminar together by synthesising all the required readings. The syllabus and earlier readings (Brinks, Levitsky and Murillo; Amengual and Dargent) are context only: use them briefly to place this week in the course arc.
+
+CENTRAL QUESTION: When rules must pass through agents with their own autonomy, interests and discretion (provinces, executive bureaucracies, frontline officials), why do rules on paper and rules in practice come apart, and who decides what the rule really is?
+
+REQUIRED CURRICULUM
+1. Van Aken and Lewis (2015), "The Political Economy of Noncompliance in China". Why some provinces met the 11th Five-Year Plan's industrial energy-intensity targets better than others. Autonomy-capacity-interests model: regulatory autonomy only gives space for noncompliance; whether it is used depends on low regulatory capacity and alternative local economic interests. Nested analysis: provincial regression plus Shaanxi, Chongqing and Guangdong. Local preferences are not simply given by institutions; note the 12th FYP fixes (cadre evaluation, Top-10,000 Enterprises Program, civil society oversight).
+2. Hassan (2015), "Continuity despite change: Kenya's new constitution and executive power". The 2010 constitution aimed to tame the "imperial presidency", yet the Provincial Administration returned as the National Administration with nearly the same structure, functions and staff. Mechanism: bureaucratic elites protect material interests by leveraging a "legitimating issue", exaggerated security threats. 50+ interviews plus archives. Formal rule change fails when the agency to be constrained implements it.
+3. Lotta, Nieto-Morales and Peeters (2024), introduction to Street-Level Bureaucracy in Weak State Institutions (ch. 1). Links Lipsky's street-level bureaucracy to Brinks et al.'s weak institutions (weakness is a matter of degree). Three agency patterns: informal privatisation, policy repair, alienative commitment; they blur in practice.
+4. Mohammed (2024), ch. 10, a Ghanaian rural hospital under the National Health Insurance Scheme. Resource scarcity and high caseloads produce coping strategies and client differentiation: "villagers" get waiting, short consultations, extra checks and denied exemptions; educated elites do not.
+5. Ehrhardt (2017), "Indigeneship, bureaucratic discretion, and institutional change in Northern Nigeria". Under the Federal Character, access to jobs requires being an "indigene", which is never formally defined. Officials in Kano fill the gap with local norms of belonging, favouring "natives" over other citizens: discretion formalises informal institutions. A technical fix (residence) meets political barriers.
+
+DIALOGUE STRUCTURE
+- Opening: the principal-agent problem behind every rule, linked to enforcement and compliance gaps.
+- Centre and province (Van Aken and Lewis); the bureaucracy that outlives the constitution (Hassan); the frontline (Lotta et al., then Mohammed as a worked case); ambiguity as power (Ehrhardt).
+- Comparison: autonomy vs discretion vs ambiguity; self-interest vs coping vs norms; is this weakness chosen (political) or suffered (capacity)?
+- Seminar strategy and high-yield takeaways: three sharp contributions for class, and one question leading into Class 8 on non-compliance.
+
+Define every term the first time you use it, keep names, places and figures exact, and challenge and test each other's readings. Begin the conversation now in full detail, moving seamlessly from topic to topic.
