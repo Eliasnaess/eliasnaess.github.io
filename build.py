@@ -88,6 +88,8 @@ PODCASTS = site.get("podcasts", True)  # false = build without audio files (smal
 # Audio on Cloudflare R2: when set, players stream from <audio_base_url>/<course>/<seminar>/<file>
 # and audio is not copied into docs/ (keeps the Pages deploy small). Upload keys are printed by the build.
 AUDIO_BASE = (site.get("audio_base_url") or "").rstrip("/")
+import hashlib
+CSS_V = hashlib.md5(open(os.path.join(ROOT, "src", "style.css"), "rb").read()).hexdigest()[:8]  # cache-busts style.css after each change
 if AUDIO_BASE: PODCASTS = True
 R2_KEYS = []
 BASE = (site.get("base_url") or "").rstrip("/")
@@ -218,7 +220,7 @@ def page(rel, title, desc, body, og=None, depth=0, kind="website", head=""):
 {f'<meta property="og:image" content="{og_img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">' if og_img else ''}
 <meta name="twitter:card" content="summary_large_image">
 {f'<link rel="canonical" href="{url}">' if url else ''}{head}
-<link rel="icon" href="{up}favicon.svg"><link rel="stylesheet" href="{up}style.css">
+<link rel="icon" href="{up}favicon.svg"><link rel="stylesheet" href="{up}style.css?v={CSS_V}">
 </head><body>
 <header class="top"><a class="home" href="{up}index.html">{E(site['name'])}</a><nav><a href="{up}classroom/index.html">Classroom</a><a href="{up}index.html#papers">Papers</a><a href="{up}index.html#courses">Courses</a><a href="{up}index.html#about">About</a></nav></header>
 <main>{body}</main>
@@ -440,19 +442,17 @@ for s in seminars:
     else:
         og_card(os.path.join(OUT, og), c["title"], s["title"], "Seminar notes")
     blocks = []
+    pp = os.path.join(s["dir"], "podcast-prompt.txt")
+    ptxt = open(pp, encoding="utf-8").read().strip() if os.path.exists(pp) else ""
+    # AI transparency: a small collapsed box under each podcast with the exact prompt given to NotebookLM
+    prompt_box = (f'<details class="prompt"><summary>Prompt behind this podcast</summary><div class="prompt-box"><p class="hint">The instructions given to Google NotebookLM, together with this seminar\'s readings{" (the same prompt for both versions)" if len(media["audio"]) > 1 else ""}. Shown as written.</p><pre class="prompt-text" style="white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%">{E(ptxt)}</pre></div></details>') if ptxt else ""
     for a in media["audio"]:
         dur = audio_duration(os.path.join(s["dir"], a)) if os.path.exists(os.path.join(s["dir"], a)) else (f'{(s.get("r2_audio") or {}).get(a)} min' if (s.get("r2_audio") or {}).get(a) else "")
         a_src = f'{AUDIO_BASE}/{s["course"]}/{s["slug"]}/{a}' if AUDIO_BASE else a
         stem = os.path.splitext(a)[0].lower()
         custom = (s.get("labels") or {}).get(stem)
         label = custom or {"deep-dive-long": "Deep-dive podcast · long version", "deep-dive-standard": "Deep-dive podcast · standard version"}.get(stem, "Deep-dive podcast" if len(media["audio"]) == 1 else stem.replace("-", " ").capitalize())
-        blocks.append(f'<figure class="media audio"><figcaption>🎧 {label}{(" · " + dur) if dur else ""}</figcaption><audio controls preload="metadata" src="{a_src}"></audio>{"" if PREVIEW else f'<a class="dl" href="{a_src}" download>Download</a>'}</figure>')
-    # AI transparency: the exact prompt given to NotebookLM for the podcasts (podcast-prompt.txt in the seminar folder)
-    pp = os.path.join(s["dir"], "podcast-prompt.txt")
-    if media["audio"] and os.path.exists(pp):
-        ptxt = open(pp, encoding="utf-8").read().strip()
-        both = " for both versions" if len(media["audio"]) > 1 else ""
-        blocks.append(f'<details class="prompt"><summary>Show the prompt behind {"these podcasts" if len(media["audio"]) > 1 else "this podcast"}</summary><p class="hint">The instructions given to Google NotebookLM{both}, together with the readings for this seminar. Shown as written, for transparency.</p><pre class="prompt-text">{E(ptxt)}</pre></details>')
+        blocks.append(f'<figure class="media audio"><figcaption>🎧 {label}{(" · " + dur) if dur else ""}</figcaption><audio controls preload="metadata" src="{a_src}"></audio>{"" if PREVIEW else f'<a class="dl" href="{a_src}" download>Download</a>'}{prompt_box}</figure>')
     if not PODCASTS and s["audio"]:
         n_a = len(s["audio"])
         blocks.append(f'<figure class="media audio"><figcaption>🎧 {n_a} deep-dive podcast{"s" if n_a != 1 else ""} for this seminar</figcaption><p class="hint">The podcasts are moving to faster hosting and will be back here shortly.</p></figure>')
