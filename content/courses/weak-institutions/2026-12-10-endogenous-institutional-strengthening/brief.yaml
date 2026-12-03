@@ -1,0 +1,71 @@
+course_arc:
+  - {week: 1, date: "2026-10-27", topic: "Recognizing Institutions", now: false}
+  - {week: 2, date: "2026-10-29", topic: "The Strength of Institutions", now: false}
+  - {week: 3, date: "2026-11-03", topic: "Institutional Weakness and Democracy", now: false}
+  - {week: 4, date: "2026-11-05", topic: "Institutional Weakness and Development", now: false}
+  - {week: 5, date: "2026-11-10", topic: "State Capacity", now: false}
+  - {week: 6, date: "2026-11-12", topic: "Society's Role in Building State Capacity", now: false}
+  - {week: 7, date: "2026-11-17", topic: "Delegation, Discretion, Ambiguity and Agency", now: false}
+  - {week: 8, date: "2026-11-19", topic: "Non-Compliance", now: false}
+  - {week: 9, date: "2026-11-24", topic: "Informal Institutions", now: false}
+  - {week: 10, date: "2026-11-26", topic: "Forbearance", now: false}
+  - {week: 11, date: "2026-12-01", topic: "Institutional Ambition", now: false}
+  - {week: 12, date: "2026-12-03", topic: "Institutional Stability and Fragility", now: false}
+  - {week: 13, date: "2026-12-08", topic: "Exogenous Institutional Strengthening", now: false}
+  - {week: 14, date: "2026-12-10", topic: "Endogenous Institutional Strengthening", now: true}
+  - {week: 15, date: "2026-12-15", topic: "In-class exam", now: false}
+context: "The course's last teaching class. Tuesday asked how a weak rule becomes strong through a push from outside (a movement, a treaty clause, local competition, term limits). Today looks for change from inside the institution itself: Mahoney and Thelen give the framework for gradual change, Onoma shows a strong-looking institution eaten away by the actors it fed, and Tsai shows informal evasion pushing a Leninist state to rewrite its formal rules. It sets up the in-class exam on 15 December, so it is also a chance to tie the course's typologies together."
+brief:
+  key_questions:
+    - "Why do institutions change gradually from within, without an external shock, and why does that make compliance a variable rather than an assumption?"
+    - "Which mode of gradual change (displacement, layering, drift, conversion) should we expect, given the strength of veto possibilities and the discretion a rule leaves, and which change agent drives it?"
+    - "Why did Kenya's land documentation decline even though it had powerful backers, and why is 'weak state capacity' the wrong diagnosis?"
+    - "How did informal evasion in China lead to formal reforms without a democratic transition, and when does endogenous change strengthen rather than weaken an institution?"
+  key_concepts:
+    - {term: "Compliance as a variable", def: "Institutions are distributional compromises, and their rules are ambiguous, so how they are interpreted and enforced is always contested. The gap between rule and enforcement is where gradual change happens.", who: "Mahoney & Thelen (2009)"}
+    - {term: "Four modes of gradual change", def: "Displacement: old rules removed and new ones introduced. Layering: new rules attached to existing ones. Drift: rules formally unchanged but their impact shifts because actors neglect a changed environment. Conversion: rules formally unchanged but strategically redeployed for new purposes.", who: "Mahoney & Thelen (2009), Table 1.1"}
+    - {term: "Veto possibilities × discretion", def: "Strong veto possibilities + low discretion → layering; strong veto + high discretion → drift; weak veto + low discretion → displacement; weak veto + high discretion → conversion.", who: "Mahoney & Thelen (2009), Table 1.2"}
+    - {term: "Change agents", def: "Insurrectionaries (neither preserve the institution nor follow its rules; displacement), symbionts (want to preserve it but don't follow its rules; the parasitic kind drive drift), subversives (want to displace it but follow its rules for now; layering), opportunists (ambiguous on both; conversion).", who: "Mahoney & Thelen (2009), Table 1.3"}
+    - {term: "Contradictory potential of institutions", def: "An institution can build a dominant coalition that backs it and, at the same time, breed parasitic actors who thrive by exploiting it and gradually undermine it.", who: "Onoma (2009)"}
+    - {term: "Adaptive informal institutions", def: "Informal coping strategies that emerge as adaptive responses to the constraints and opportunities of formal institutions and violate their spirit or letter. Protected by local officials and copied, they become evidence national reformers use to change the formal rules.", who: "Tsai (2006)"}
+    - {term: "Wearing a red hat (dai hongmaozi)", def: "Registering a private business as a collective enterprise, at a time when private firms with more than eight employees were not legally permitted.", who: "Tsai (2006)"}
+  takeaways:
+    - "Mahoney and Thelen: big change can come in small steps. The House of Lords survived democratization and, through reforms in 1911, 1958 and 2000, became a defender of civil liberties. The type of change depends on the political context (veto possibilities) and the institution (discretion), and each type has a typical change agent."
+    - "Onoma: land titles in Kenya should have been self-reinforcing, yet by 2004 they had fallen into disrepute. Con men sold fake documents; by the 1970s well-connected politicians and land-buying company executives copied them to fund campaigns and reshape constituencies. The state became unwilling, not unable, to enforce, so the result was drift driven by parasitic symbionts. Exploitation was already under way in May 1991, before multiparty democracy was announced, so democratization amplified the decline rather than causing it."
+    - "Tsai: in a nondemocratic setting, formal change followed informal practice. Red-hat firms preceded the 1988 amendment permitting the private sector; entrepreneurs in the Party (7% of business owners admitted membership in 1991, over a third by 2003) preceded Jiang Zemin's 1 July 2001 speech and the Three Represents; and the 2004 amendments protected private property."
+    - "Put together: endogenous change cuts both ways. In Kenya rule-evasion weakened the institution; in China it pushed the state to rewrite (and so strengthen the fit of) its formal rules. A useful exam move is to ask who protects the evaders and whether their practice is copied upward into the rules or downward into impunity."
+  cases:
+    - {name: "British House of Lords", reading: "Mahoney & Thelen (2009)", detail: "An undemocratic chamber Labour pledged to abolish, reformed instead by limiting its powers (1911), adding life peerages (1958) and cutting hereditary peers (2000), until it became a significant player in defending civil liberties."}
+    - {name: "Land documentation in Kenya", reading: "Onoma (2009)", detail: "Colonial and postcolonial states popularized titles; settlers and new African landed elites defended the 'sanctity of land titles'; con men, then politicians and land-buying companies, exploited them; by 2004 titles had 'fallen into disrepute' (Kenya 2004, cited by Onoma)."}
+    - {name: "Red hats, red capitalists and China's constitution", reading: "Tsai (2006)", detail: "Private firms disguised as collectives, Party members running businesses, then formal change: 1988 private sector permitted, 1999 non-public economy a 'major component', 2001 Three Represents speech, 2004 private property protected."}
+  readings:
+    - {author: "Mahoney & Thelen", year: 2009, title: "A Theory of Gradual Institutional Change", pages: "ch. 1 in Explaining Institutional Change, pp. 1–37", one_line: "Gradual change comes from ambiguous rules and contested compliance; context and institution predict the mode and the change agent."}
+    - {author: "Onoma", year: 2009, title: "The Contradictory Potential of Institutions: The Rise and Decline of Land Documentation in Kenya", pages: "ch. 3 in Explaining Institutional Change, pp. 63–93", one_line: "Institutions can breed the parasites that hollow them out; Kenya's land titles declined through drift, not democratization."}
+    - {author: "Tsai", year: 2006, title: "Adaptive Informal Institutions and Endogenous Institutional Change in China", pages: "World Politics 59(1): 116–141", one_line: "Informal coping strategies, protected locally and copied widely, drove formal reforms of China's private sector, Party and constitution."}
+quiz:
+  - type: mc
+    q: "In Mahoney and Thelen's framework, which mode of change is expected where veto possibilities are strong and the institution leaves high discretion in interpretation and enforcement?"
+    options: ["Drift", "Layering", "Conversion", "Displacement"]
+    answer: 0
+    why: "Table 1.2: strong veto + low discretion → layering; strong veto + high discretion → drift; weak veto + low discretion → displacement; weak veto + high discretion → conversion."
+  - type: mc
+    q: "Which change agent wants to displace an institution but follows its rules for now?"
+    options: ["Subversives", "Insurrectionaries", "Parasitic symbionts", "Opportunists"]
+    answer: 0
+    why: "Table 1.3: subversives seek to replace the institution but work within its rules, which makes them associated with layering. Insurrectionaries neither preserve nor follow; symbionts preserve but don't follow; opportunists are ambiguous on both."
+  - type: mc
+    q: "According to Onoma, why did Kenya's land documentation decline?"
+    options: ["Parasitic actors close to the state exploited it and the state became unwilling to enforce, producing drift", "Multiparty democratization in 1991 broke the system", "The state lacked the capacity to register land", "Land titles never had powerful backers"]
+    answer: 0
+    why: "Onoma rejects the democratization story (exploitation was visible before multiparty politics was announced) and says the problem was not just weak capacity: as people close to the state copied the con men, state agencies became less willing to act."
+  - type: mc
+    q: "In Tsai's account, what did 'wearing a red hat' help bring about?"
+    options: ["The 1988 legalization of private enterprises with more than eight employees", "The 2001 ban on Party members owning businesses", "Kenya-style decline of property titles", "Immediate democratization of local government"]
+    answer: 0
+    why: "Red-hat collectives showed private enterprise was already thriving; the 1988 constitutional amendment then permitted the private sector, which made the disguise less necessary."
+  - type: short
+    q: "Why does rule-evasion weaken the institution in Kenya but transform the formal rules in China?"
+    model: "In Kenya the evaders were parasitic symbionts: they needed titles to stay valuable but exploited them, and as politicians joined in, the state stopped enforcing, so the gap between rule and practice widened (drift). In China the evaders were coping with restrictive rules; local officials protected them because they delivered growth, and national reformers used their success as evidence to change the rules (1988, 2001, 2004), closing the gap from the top. A good answer names who protects the evaders and whether their practice is copied into the rules or into impunity, and uses Mahoney and Thelen's agents and modes (parasitic symbionts and drift for Kenya; layering or conversion for China, with the caveat that the red hat fits no cell cleanly)."
+  - type: short
+    q: "Is Mahoney and Thelen's typology predictive or only descriptive? Use one of today's cases."
+    model: "It claims more than description: Table 1.2 predicts the mode from veto possibilities and discretion, and Table 1.3 links each mode to a type of agent. Onoma fits well: Kenyan titles left wide enforcement discretion, strong backers blocked formal replacement, and parasitic symbionts produced drift. Tsai is harder: a Leninist state has strong veto players, yet the outcome looks like formal rule change (closer to layering), driven by actors who break the rules (closer to insurrectionaries or symbionts). A good answer notes the authors admit agents can switch roles across arenas and time, which helps realism but weakens prediction."
