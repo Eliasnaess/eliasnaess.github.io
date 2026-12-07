@@ -6,7 +6,7 @@ summary: Weak rules exist, so how do they become strong? Falleti shows prior con
 labels:
   deep-dive-long: "How weak laws gain real power · long"
   deep-dive-standard: "How toothless laws gain real power · standard"
-r2_audio_pending:
+r2_audio:
   deep-dive-long.mp3: 64
   deep-dive-standard.mp3: 22
 image_notes:

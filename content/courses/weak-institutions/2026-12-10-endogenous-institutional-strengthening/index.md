@@ -6,7 +6,7 @@ summary: Can institutions change, and even get stronger, from the inside? Mahone
 labels:
   deep-dive-long: "Rule evasion built China and broke Kenya · long"
   deep-dive-standard: "How rule evasion reshapes state institutions · standard"
-r2_audio_pending:
+r2_audio:
   deep-dive-long.mp3: 64
   deep-dive-standard.mp3: 22
 image_notes:
