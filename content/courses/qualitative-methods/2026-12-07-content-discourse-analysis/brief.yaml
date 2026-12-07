@@ -1,0 +1,67 @@
+course_arc:
+  - {week: 1, date: "2026-10-26", topic: "Research questions, concepts, and causal inference", now: false}
+  - {week: 2, date: "2026-11-02", topic: "Cross-case methods: case selection and comparison", now: false}
+  - {week: 3, date: "2026-11-09", topic: "Within-case methods: process tracing", now: false}
+  - {week: 4, date: "2026-11-16", topic: "Ethics of field research; ethnographic research", now: false}
+  - {week: 5, date: "2026-11-23", topic: "Interviewing", now: false}
+  - {week: 6, date: "2026-11-30", topic: "Archival research", now: false}
+  - {week: 7, date: "2026-12-07", topic: "Content and discourse analysis", now: true}
+  - {week: 8, date: "2026-12-16", topic: "Final exam", now: false}
+context: "Weeks 4–6 were about collecting material: fieldnotes, interviews and archival documents. This last teaching week is about analysing it. Schreier offers a systematic way to describe what texts say; Gee and Handford and Islas Weinstein ask what language does, in context and in relation to power. The final exam on Wednesday 16 December covers all weeks."
+brief:
+  key_questions:
+    - "How can we describe the meaning of a large body of text systematically without just confirming what we expected?"
+    - "What is the difference between what a sentence means in general and what it means in a particular situation?"
+    - "How do discourses make some political ideas thinkable and others not, and how can a researcher show this?"
+    - "When should a political scientist code texts, and when should they interpret them?"
+  key_concepts:
+    - {term: "Qualitative content analysis (QCA)", def: "A method for systematically describing the meaning of qualitative data by assigning parts of the material to the categories of a coding frame. It reduces data, is systematic and is flexible.", who: "Schreier (2013)"}
+    - {term: "Coding frame", def: "At least one main category (an aspect you want to know about) with at least two subcategories (what the material says about it). It must be unidimensional, its subcategories mutually exclusive, and exhaustive (residual categories cover the rest).", who: "Schreier (2013)"}
+    - {term: "Concept-driven vs data-driven categories", def: "Categories built from theory, prior research or an interview guide versus categories generated from the material itself (subsumption until saturation, successive summarizing, comparing). QCA always includes some data-driven categories so the frame fits the material.", who: "Schreier (2013)"}
+    - {term: "Situated (utterance-token) meaning", def: "The specific meaning a word or structure takes in a given context, as opposed to its general meaning range (utterance-type meaning): 'coffee' can be a liquid, beans or containers.", who: "Gee and Handford (2012)"}
+    - {term: "The frame problem", def: "Any aspect of context can change an utterance's meaning and context is indefinitely large, so an interpretation is only defensible once widening the context no longer changes it. It is also a tool for showing what a text leaves unsaid.", who: "Gee and Handford (2012)"}
+    - {term: "Constative vs performative utterances", def: "Constatives describe and can be true or false ('It is cold'); performatives do something ('You are under arrest') and succeed through accepted conventions, not the speaker's intention.", who: "Islas Weinstein (2024), after Austin"}
+    - {term: "Foucauldian vs critical discourse analysis", def: "Both study how discourses reproduce power. FDA sees power as productive as well as limiting; CDA focuses on domination and is problem-oriented, aiming to address social wrongs.", who: "Islas Weinstein (2024)"}
+  takeaways:
+    - "Schreier: QCA follows eight fixed steps, from research question to presenting findings. The coding frame is built and piloted on the same material, tested by double coding for consistency and checked for validity (heavy use of residual categories is a warning sign), then frozen for the main analysis."
+    - "Schreier: QCA is descriptive and, in her words, 'naive' about its material. For critical analysis use discourse analysis, for theory building grounded theory, and for multiple meanings semiotics."
+    - "Gee and Handford: we do things with language, not only say things. Claims about situated meaning must fit what we know of form and function in grammar, and their validity depends on how much context has been considered."
+    - "Islas Weinstein: discourse includes words, images and semiotic practices. Analyse content and rhetoric, silences and metadata, who speaks with what authority, and how a discourse is received. Say exactly which techniques you use, and don't claim access to people's 'true' thoughts."
+  cases:
+    - {name: "Terri Schiavo and health-care priorities", reading: "Schreier (2013)", detail: "Interviews on ending life support coded with main categories such as Opinion and Reasons against, each subcategory defined by a name, description, example and decision rules (e.g. 'unethical procedure' vs 'manner of death')."}
+    - {name: "Little Orphan Annie", reading: "Schreier (2013)", detail: "Shannon's 1954 study of 104 weekly strips (1948–50), an early qualitative content analysis showing conservative, anti-Roosevelt values in a children's cartoon."}
+    - {name: "The Whig and Tory sentence", reading: "Gee and Handford (2012)", detail: "Fronting the dependent clause makes 'both narrowly confined to the privileged classes' a taken-for-granted concession and the parties' differences the asserted claim."}
+    - {name: "Children dying of malaria", reading: "Gee and Handford (2012)", detail: "Widening the context from medical facts to health inequality shows that a narrow 'because' hides poverty and underdevelopment."}
+    - {name: "The Coloso statue, Mexico 2010", reading: "Islas Weinstein (2024)", detail: "A state-commissioned bicentennial statue meant to represent 'the Mexican people' was mocked as a corrupt ex-president or a narco saint, revealing the state's failing hold on national narratives."}
+    - {name: "'Our university is diverse'", reading: "Islas Weinstein (2024), citing Ahmed", detail: "The same utterance can push an institution to change or breed complacency, so analysing it requires studying its effects, not only its content."}
+  readings:
+    - {author: "Schreier", year: 2013, title: "Qualitative Content Analysis, in Flick (ed.), The SAGE Handbook of Qualitative Data Analysis, ch. 12", pages: "ch. 12", one_line: "What QCA is, where it came from, and how to build, pilot and apply a coding frame step by step."}
+    - {author: "Islas Weinstein", year: 2024, title: "Discourse Analysis (Cyr & Goodman ch. 35)", pages: "410–419", one_line: "An interpretivist guide to studying discourse in political science: content, rhetoric, silences, performativity, authority and reception."}
+    - {author: "Gee and Handford", year: 2012, title: "Introduction, The Routledge Handbook of Discourse Analysis", pages: "1–6", one_line: "Discourse analysis as the study of language in use: situated meaning, form and function, and the frame problem."}
+quiz:
+  - type: mc
+    q: "In Schreier's account, what does the requirement of mutual exclusiveness mean?"
+    options: ["A coding unit can be assigned to only one subcategory within a given main category", "Each coding unit can be coded only once in the whole frame", "Main categories may not overlap with the interview guide", "Two coders must always agree"]
+    answer: 0
+    why: "The same unit can be coded under several main categories (e.g. Opinion and Reasons), but only once within each main category."
+  - type: mc
+    q: "What signals that a data-driven part of a coding frame lacks validity?"
+    options: ["High coding frequencies in residual categories", "Low agreement between two coders", "More than three hierarchical levels", "Categories built from an interview guide"]
+    answer: 0
+    why: "Schreier: where residual categories are used a lot, the frame does not describe the material adequately and new subcategories are needed. Low agreement is a consistency problem."
+  - type: mc
+    q: "'You're fired!' said by a manager is, in Austin's terms used by Islas Weinstein:"
+    options: ["A performative utterance", "A constative utterance", "An utterance-type meaning", "A residual category"]
+    answer: 0
+    why: "It does something rather than describing something, and it works because of the conventions around who may say it."
+  - type: mc
+    q: "According to Gee and Handford, when can a discourse analyst stop widening the context?"
+    options: ["When further widening no longer changes the interpretation", "Once the full text has been read", "When two coders agree", "Never; no interpretation can be defended"]
+    answer: 0
+    why: "That is their answer to the frame problem; the claim then stays open to later falsification, as in all empirical inquiry."
+  - type: short
+    q: "Why does Schreier call qualitative content analysis 'naive', and what does she recommend instead for critical analysis?"
+    model: "QCA focuses on describing the material and takes it for granted, without questioning how it was produced or what power it serves; it is ontologically and epistemologically naive. For a critical analysis she points to discourse analysis (and to grounded theory for theory building, semiotics for multiple meanings)."
+  - type: short
+    q: "You have 200 parliamentary speeches on migration. Sketch how you would analyse them with QCA and with discourse analysis, and say what each would show."
+    model: "QCA: research question, select a varied sample, build a frame (concept-driven main categories such as framing of migrants, data-driven subcategories), segment thematically, pilot with double coding, freeze the frame and code all speeches; it shows systematically what is said and how often. Discourse analysis: read for situated meaning, rhetoric, silences (e.g. which words are avoided), who speaks with what authority and how speeches were received; it shows how the debate makes some policies thinkable and others not."
