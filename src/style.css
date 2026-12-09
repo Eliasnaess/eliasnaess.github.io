@@ -204,3 +204,38 @@ details.prompt>summary:hover,details.prompt>summary:focus-visible{color:var(--in
 .prompt-box .hint{margin:0 0 .5rem;font-size:12.5px}
 .prompt-text{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;max-width:100%;box-sizing:border-box;font:12px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ink);max-height:16rem;overflow-y:auto;overflow-x:hidden;margin:0}
 @media (max-width:560px){details.prompt>summary{min-height:44px}}
+
+/* Classroom exam-practice edition */
+.exam .arch{margin:0 0 2.2rem;scroll-margin-top:4rem}.exam .arch>h2 .n,.exam .xq .n{display:inline-block;min-width:1.9em;padding:.05em .35em;margin-right:.3em;border-radius:6px;background:var(--acc);color:var(--acc-ink);font:600 .8em var(--sans);text-align:center}
+.exam .asks{font-size:1.05rem;font-weight:600;margin:.3rem 0}.exam .hook{padding:.6rem .8rem;border-left:3px solid var(--acc);background:var(--bg2);border-radius:0 8px 8px 0;font:600 .98rem var(--sans)}
+.exam .hook::before{content:"Memory hook";display:block;font:500 .7rem var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+ul.moves{list-style:none;padding:0;display:grid;gap:.5rem}ul.moves>li{padding:.65rem .8rem;border:1px solid var(--line);border-radius:10px}
+ul.moves b{display:block;font:600 .95rem var(--sans);color:var(--acc)}ul.moves li>span{display:block;font-size:.96rem;margin-top:.2rem}
+ul.moves .terms i,.exam .xb{display:inline-block;font:500 .76rem var(--sans);font-style:normal;padding:.1rem .45rem;margin:.1rem .25rem .1rem 0;border:1px solid var(--line);border-radius:99px;background:var(--bg2)}
+ul.moves .why{font-size:.9rem;color:var(--mute)}.exam .src{display:block;font:.78rem var(--sans);color:var(--mute);margin-top:.2rem}.exam .src::before{content:"Source: "}
+ul.moves details{margin-top:.3rem;font-size:.92rem}ul.moves summary,.exam details.ans>summary,.exam .arch>details>summary{cursor:pointer;font:500 .86rem var(--sans);color:var(--acc)}
+.xjump{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0 1.4rem}.xjump a{padding:.3rem .65rem;border:1px solid var(--line);border-radius:99px;font:500 .8rem var(--sans);text-decoration:none;color:var(--ink)}
+.xmd{overflow-x:auto}.xmd table{border-collapse:collapse;width:100%;font:.84rem/1.4 var(--sans);min-width:520px;margin:.5rem 0 1rem}.xmd th,.xmd td{border:1px solid var(--line);padding:.45rem .55rem;text-align:left;vertical-align:top}.xmd th{background:var(--bg2);font-weight:600}
+.xmd ul,.xmd ol{padding-left:1.2rem}.xmd li{margin:.25rem 0}.xmd p,.xmd li{font-size:.96rem}
+.exam .xin{padding:.4rem .85rem .9rem}.exam .xin h4,.exam .xrev h4{margin:1rem 0 .3rem;font:600 .9rem var(--sans)}
+.xprompt{padding:.75rem .9rem;border:1px solid var(--line);border-radius:10px;background:var(--bg2);margin:.5rem 0}.xprompt p{margin:.35rem 0}.xprompt blockquote{margin:.6rem 0 .2rem;padding:.1rem .8rem;border-left:3px solid var(--line);background:var(--bg);font-size:.95rem}
+.exam details.ans{margin:.5rem 0;border:1px solid var(--line);border-radius:10px;padding:.45rem .85rem}.exam details.ans.top{border-color:var(--acc)}.exam details.ans p{font-size:.98rem}
+.exam textarea{width:100%;box-sizing:border-box;padding:.75rem;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:1rem/1.55 var(--sans);resize:vertical}
+.xbar,.xbtns{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:.4rem 0;font:.85rem var(--sans);color:var(--mute)}.xbar .wc{margin-right:auto}
+.xbar button,.xbtns button,.simbar button{padding:.42rem .8rem;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:500 .86rem var(--sans);cursor:pointer}
+.xbtns button.pri,.simbar button.pri{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.xt{font-weight:600;color:var(--acc)}.xt.low,.timer.low{color:#AF3029}
+.exam .model,.exam .mine{padding:.7rem .9rem;border-left:3px solid var(--acc);background:var(--bg2);margin:.6rem 0}.exam .mine{border-left-color:var(--line)}.exam .model h4{margin-top:0}
+table.rub input{width:3.6em;padding:.3rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit}table.rub td:last-child{white-space:nowrap}
+ul.srcs{padding-left:1.1rem;font-size:.9rem}.exam .xb.done{border-color:var(--acc);color:var(--acc);font-weight:600}.xhl{line-height:2}
+ol.topmarks li{margin:.3rem 0}
+.simbar{position:sticky;top:3.1rem;z-index:4;display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;padding:.5rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--bg2);margin-bottom:1rem}
+.simbar .timer{position:static;background:none;padding:0;min-width:6.5em}.simnav{display:flex;gap:.3rem;margin-right:auto}.simsub{display:flex;gap:.3rem}
+.simnav button{min-width:2.6em}.simnav button.has{border-color:var(--acc)}.simnav button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}.simnav button.flag::after{content:" ⚑";color:#BC5215}
+@media print{.exam .ptabs,.exam .quizfacts,.exam .xjump,.exam .noprint,.exam .lead,.exam .credit,.exam .kicker{display:none}.exam .arch{break-inside:auto}ul.moves>li,ul.traps li{break-inside:avoid}.exam .xmd table{min-width:0;font-size:8.5pt}.exam h1{font-size:16pt}}
+@media (max-width:520px){.simbar{gap:.35rem;padding:.4rem .5rem;top:2.9rem}.simbar .timer{min-width:0;font-size:.9rem}.simbar button{padding:.35rem .6rem}.simnav button{min-width:2.2em}}
+.nw{white-space:nowrap}.simwarn{flex-basis:100%;font:600 .85rem var(--sans);color:#AF3029}
+.simrun .ptabs button:not([data-tab=sim]){opacity:.45}.simrun .ptabs::after{content:"Exam running: closed book, the clock keeps going";flex:0 0 auto;align-self:center;font:500 .78rem var(--sans);color:#AF3029;padding:0 .5rem}
+@media (max-width:600px){table.rub{min-width:0}table.rub thead{display:none}table.rub tr{display:block;padding:.5rem 0;border-bottom:1px solid var(--line)}table.rub td{display:block;border:0;padding:.15rem 0}
+.ptabs button{min-height:40px}.xjump a,.exam .filters button{min-height:40px;display:inline-flex;align-items:center}}
+@media print{.exam ul.moves>li{padding:.3rem .5rem;font-size:10pt;break-inside:auto}.exam .arch{margin-bottom:1rem}}

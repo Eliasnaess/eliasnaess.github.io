@@ -253,7 +253,8 @@ def paper_item(p, up="", show_course=True):
 def seminar_item(s, up="", show_course=True):
     c = courses[s["course"]]
     bits = []
-    if s.get("prep"): bits += ["Quiz prep", f'{len(s["prep"].get("mcq", []))} questions', "Flashcards", "Mock quiz"]
+    if (s.get("prep") or {}).get("kind") == "exam": bits += ["Exam practice", f'{sum(len(a.get("questions", [])) for a in s["prep"]["exam"]["archetypes"])} questions', "Model answers", "Simulator"]
+    elif s.get("prep"): bits += ["Quiz prep", f'{len(s["prep"].get("mcq", []))} questions', "Flashcards", "Mock quiz"]
     if s.get("brief"): bits.append("Brief")
     if s["audio"]: bits.append("Podcast")
     if s["video"]: bits.append("Video")
@@ -400,6 +401,80 @@ def prep_html(s, c, media_blocks, docs_html):
 <section class="ptab" id="tab-listen" hidden>{listen}{docs_html}</section>
 <script type="application/json" id="prep-data">{data}</script>"""
 
+# ---------- Classroom exam-practice edition (open questions): prep.yaml with  kind: exam ----------
+EXAM_TABS = [("start", "Start"), ("skeletons", "Skeletons"), ("tools", "Tools"), ("worked", "Worked examples"),
+             ("bank", "Question bank"), ("sim", "Exam simulator"), ("traps", "Traps"), ("listen", "Listen")]
+
+def exam_html(s, c, media_blocks, docs_html):
+    X = s["prep"]["exam"]; A = X["archetypes"]; F = X.get("facts", {})
+    def esc(x): return E(str(x))
+    def paras(t): return "".join(f"<p>{esc(p.strip())}</p>" for p in re.split(r"\n\s*\n", str(t or "").strip()) if p.strip())
+    def md(t): return '<div class="xmd">' + render_md(str(t or "")) + "</div>"
+    def chips(terms): return "".join(f"<i>{esc(t)}</i>" for t in terms or [])
+    SEL = ' aria-selected="true"'
+    tabs = "".join(f'<button type="button" role="tab" data-tab="{k}"{SEL if i == 0 else ""}>{v}</button>' for i, (k, v) in enumerate(EXAM_TABS))
+    facts = "".join(f'<div><span class="k">{k}</span><span class="v">{esc(v)}</span></div>' for k, v in
+                    [("When", F.get("when", "")), ("Format", F.get("format", "")), ("Covers", F.get("scope", "")), ("Tests", F.get("tests", ""))])
+    nq = sum(len(a.get("questions", [])) for a in A)
+    jump = lambda pre: '<p class="xjump">' + "".join(f'<a href="#{pre}-{esc(a["id"])}">{esc(a["id"])} · {esc(a["title"])}</a>' for a in A if (pre != "tl" or a.get("tool")) and (pre != "wk" or a.get("worked")) and (pre != "tr" or a.get("traps"))) + "</p>"
+    printbtn = '<button type="button" class="reveal2 noprint" data-print>Print this tab</button>'
+    # master skeleton
+    M = X.get("master") or {}
+    master = ""
+    if M:
+        steps = "".join(f'<li><b>{esc(m["name"])}</b><span class="ask">{esc(m["ask"])}</span><details><summary>Options from the readings</summary><p>{esc(m["options"])}</p><p class="src">{esc(m["source"])}</p></details></li>' for m in M.get("steps", []))
+        master = f'<section class="arch"><h2>{esc(M.get("title", "Master skeleton"))}</h2><p class="hook">{esc(M.get("hook", ""))}</p><ul class="moves">{steps}</ul></section>'
+    # skeletons / tools / worked / traps per archetype
+    sk = tl = wk = tr = ""
+    for a in A:
+        aid = esc(a["id"]); head = f'<span class="n">{aid}</span> {esc(a["title"])}'
+        like = f' <span class="hint">{esc(a["likelihood"])}</span>' if a.get("likelihood") else ""
+        moves = "".join(f'<li><b>{esc(m["name"])}</b><span>{esc(m["do"])}</span><span class="terms">{chips(m.get("terms"))}</span><span class="why"><em>Why it earns marks:</em> {esc(m.get("why", ""))}</span><span class="src">{esc(m.get("source", ""))}</span></li>' for m in a["skeleton"]["moves"])
+        reads = f'<details><summary>Readings behind this type</summary><ul>{li(a.get("readings"))}</ul></details>' if a.get("readings") else ""
+        sk += f'<section class="arch" id="sk-{aid}"><h2>{head}{like}</h2><p class="asks">{esc(a.get("asks", ""))}</p>{f"<p>{esc(a["why_it_matters"])}</p>" if a.get("why_it_matters") else ""}<p class="hook">{esc(a["skeleton"]["hook"])}</p><ul class="moves">{moves}</ul>{reads}</section>'
+        if a.get("tool"):
+            cards = ""
+            for cd in a.get("cards", []):
+                proc = "".join(f'<li><b>{esc(p["step"])}</b><span>{esc(p["do"])}</span><span class="terms">{chips(p.get("terms"))}</span><span class="src">{esc(p.get("source", ""))}</span></li>' for p in cd.get("procedure", []))
+                cards += (f'<details class="rd xcard"><summary><span class="who">Technique card</span><span class="what">{esc(str(cd["title"]).capitalize())}</span></summary><div class="xin">'
+                          f'<h4>Choose it when</h4>{md(cd.get("choose_when"))}<h4>Types</h4>{md(cd.get("types"))}<h4>Procedure</h4><ul class="moves">{proc}</ul>'
+                          f'<h4>Biases and remedies</h4>{md(cd.get("biases"))}<h4>Ethics</h4>{md(cd.get("ethics"))}<h4>Examples from the readings</h4>{md(cd.get("example"))}</div></details>')
+            tl += f'<section class="arch" id="tl-{aid}"><h2>{head}</h2><h3>{esc(a["tool"]["title"])}</h3>{md(a["tool"]["md"])}{cards}</section>'
+        w = a.get("worked")
+        if w:
+            notes = "".join(f'<li><b>{esc(n["what"])}</b><span>{esc(n["why"])}</span></li>' for n in w.get("notes", []))
+            wk += (f'<section class="arch" id="wk-{aid}"><h2>{head}</h2><div class="xprompt">{paras(w["question"])}{f"<blockquote>{paras(w["text"])}</blockquote>" if w.get("text") else ""}</div>'
+                   f'<p class="hint">Plan your own answer first. Then open the bare pass, then the top answer, and find the differences yourself before you read the notes.</p>'
+                   f'<details class="ans pass"><summary>A bare pass · grade {esc(w.get("pass_grade", "6"))}</summary>{paras(w["pass_answer"])}</details>'
+                   f'<details class="ans top"><summary>A top answer · grade {esc(w.get("top_grade", "9"))}</summary>{paras(w["top_answer"])}</details>'
+                   f'<details class="ans"><summary>What the top answer does that the pass does not</summary><ul class="traps">{notes}</ul></details></section>')
+        if a.get("traps"):
+            tr += f'<section class="arch" id="tr-{aid}"><h2>{head}</h2><ul class="traps">' + "".join(f'<li><b>{esc(x["a"])}</b><span>{esc(x["b"])}</span><span class="src">{esc(x.get("source", ""))}</span></li>' for x in a["traps"]) + "</ul></section>"
+    plan = "".join(f'<li><b>{esc(p["when"])}</b><span>{esc(p["do"])}</span></li>' for p in X.get("plan", []))
+    lo, hi = (X.get("words") or [300, 600])[:2]
+    listen = (f'<h2>Audio: the hosts design studies aloud</h2><p class="hint">Paste this prompt into NotebookLM (Audio Overview, customise, long) with all course readings selected. The finished episode appears here when it is uploaded.</p>'
+              f'<pre class="prompt-text" id="audio-prompt" style="white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%">{esc(X.get("audio_prompt", "").strip())}</pre><button type="button" class="reveal2" data-copy="#audio-prompt">Copy prompt</button>' if X.get("audio_prompt") else "") + (media_blocks or "")
+    qs = [dict(q, arch=a["id"], archTitle=a["title"], hook=a["skeleton"]["hook"]) for a in A for q in a.get("questions", [])]
+    data = json.dumps({"qs": qs, "archs": [[a["id"], a["title"]] for a in A if a.get("questions")], "date": X.get("date", ""), "start": X.get("start", "09:00"),
+                       "minutes": X.get("minutes", 120), "draw": X.get("draw", 3), "words": [lo, hi], "course": c["title"],
+                       "key": f'exam-{s["course"]}-{s["slug"]}'}, ensure_ascii=False).replace("</", "<\\/")
+    return f"""<div class="quizfacts">{facts}<div class="cd"><span class="k">Countdown</span><span class="v" data-countdown></span></div></div>
+<nav class="ptabs" role="tablist">{tabs}</nav>
+<section class="ptab" id="tab-start"><h2>What a top answer does</h2><ol class="topmarks">{li(X.get("top_marks"))}</ol>
+<h2>40 minutes per question</h2><ul>{li(X.get("timing"))}</ul>
+<h2>How to use this page</h2>{md(X.get("how"))}
+<h2>Day by day to the exam</h2><ol class="plan">{plan}</ol>
+<h2>Your weak moves</h2><p class="hint">Every time you mark an answer with the rubric, the moves where you lost points are counted here. Saved in this browser only.</p><div class="weak" data-weak></div>
+<h2>Your marked answers</h2><div class="xhist" data-hist></div></section>
+<section class="ptab" id="tab-skeletons" hidden><p class="hint">One skeleton per question type: the moves of a top answer, in order, with the exact terms and where they come from. Learn the hook, then write the moves from memory. {printbtn}</p>{jump("sk")}{master}{sk}</section>
+<section class="ptab" id="tab-tools" hidden><p class="hint">One decision tool per question type. Every row carries its source. {printbtn}</p>{jump("tl")}{tl}</section>
+<section class="ptab" id="tab-worked" hidden><p class="hint">One question per type, answered twice with the course's own examples: once for a bare pass, once for top marks.</p>{jump("wk")}{wk}</section>
+<section class="ptab" id="tab-bank" hidden><p class="hint">{nq} exam questions on fresh cases. Write your answer first ({lo}–{hi} words), then open the model answer and mark yourself with the rubric.</p><div class="filters" data-for="bank"></div><div class="xq-list"></div></section>
+<section class="ptab" id="tab-sim" hidden><div class="sim" data-sim></div></section>
+<section class="ptab" id="tab-traps" hidden><p class="hint">Points that are easy to confuse, and the rule that resolves each one.</p>{jump("tr")}{tr}</section>
+<section class="ptab" id="tab-listen" hidden>{listen}{docs_html}</section>
+<script type="application/json" id="exam-data">{data}</script>"""
+
 # ---------- pages ----------
 # papers
 for p in papers:
@@ -477,6 +552,16 @@ for s in seminars:
         step2 = "Listen and look" if (media["audio"] or s["audio"]) else "Look"
         hint2 = '<p class="hint">Two takes on the same readings: pick the length that fits your commute.</p>' if len(media["audio"]) > 1 else ""
         listen = f'<section id="step-2" class="step"><h2><span class="n">2</span> {step2}</h2>{hint2}{listen}</section>'
+    if (s.get("prep") or {}).get("kind") == "exam":
+        body = f'''<article class="seminar prep exam">
+<p class="kicker"><a href="../../../classroom/index.html">The Classroom</a> · <a href="../index.html">{E(c["title"])}</a> · Exam practice{(" · " + day_date(s.get("date"))) if s.get("date") else ""}</p>
+<h1>{E(s["title"])}</h1>{f'<p class="lead">{E(s["summary"])}</p>' if s.get("summary") else ""}
+<div class="bar"><span>Exam practice · open questions</span><span class="actions">{share_btn()}</span></div>
+{exam_html(s, c, "".join(blocks), "")}
+<p class="credit">Skeletons, tools, questions and model answers are written with Claude from the course readings and checked against them page by page; they are my own study material, not the examiner's. The real exam questions will differ. AI-generated material can contain mistakes: check anything important against the original texts. Not affiliated with the course.</p>
+</article>'''
+        page(f"{dest_rel}/index.html", s["title"], s.get("summary") or "Exam practice", body, og, depth=3, kind="article")
+        continue
     if s.get("prep"):
         docs_html = "".join(f'<details class="nlm"><summary>NotebookLM study guide · tap to open</summary><section class="prose notes">{render_md(open(os.path.join(s["dir"], d), encoding="utf-8").read())}</section></details>' for d in s["docs"])
         body = f'''<article class="seminar prep">
