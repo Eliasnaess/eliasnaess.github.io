@@ -6,7 +6,9 @@ summary: "Is gender a fixed, material fact about a body, or something made by co
 labels:
   deep-dive-long: "Gender in Abhidharma and Yogācāra · long"
   deep-dive-standard: "Gender in Abhidharma and Yogācāra · standard"
-r2_audio_pending: true
+r2_audio:
+  deep-dive-long.mp3: 43
+  deep-dive-standard.mp3: 22
 image_notes:
   infographic-1: "The concept map. The Vaibhāṣika row repeating 'female body must be discarded for male rebirth' is Li's reading of Sarvāstivāda realism, not a claim Ngaserin makes. The label 'Sautrāntika' for Vasubandhu and 'Kuiji/Xuanzang' for Chinese Yogācāra are NotebookLM's additions, so check them against the readings before relying on them."
   infographic-2: "Voices in dialogue. Typos: 'Togs', 'Femole', 'mele', 'Detands', 'Valbhāsika', 'Ṣtimālā' (Śrīmālā), 'Badnisattva'. The positions of Dharmatrāta and Buddhadeva are summarised very briefly; check them against Ngaserin pp. 120–128."
