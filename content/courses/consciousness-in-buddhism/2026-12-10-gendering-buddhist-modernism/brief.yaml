@@ -1,0 +1,67 @@
+course_arc:
+  - {week: 1, date: "2026-09-10", topic: "Buddhist Philosophy of Consciousness in its Historical Context", now: false}
+  - {week: 2, date: "2026-09-17", topic: "Consciousness as Dharma: Abhidharma Taxonomy in the Kośa", now: false}
+  - {week: 3, date: "2026-09-24", topic: "Sarvāstivāda Epistemology: Does the Eye See?", now: false}
+  - {week: 4, date: "2026-10-01", topic: "Sarvāstivāda Metaphysics: Temporality", now: false}
+  - {week: 5, date: "2026-10-08", topic: "The Yogācāra Refutation of Early Buddhist Realism", now: false}
+  - {week: 6, date: "2026-10-15", topic: "Early Chinese Yogācāra I: Paramārtha's Philosophy of Mind", now: false}
+  - {week: 7, date: "2026-10-29", topic: "Early Chinese Yogācāra II: Consciousness and Tathāgatagarbha", now: false}
+  - {week: 8, date: "2026-11-05", topic: "Later Chinese Yogācāra I: Redefining Consciousness", now: false}
+  - {week: 9, date: "2026-11-12", topic: "Later Chinese Yogācāra II: Intentional Structure of Consciousness", now: false}
+  - {week: 10, date: "2026-11-19", topic: "Reframing the Idealism Debate I: A Shared World", now: false}
+  - {week: 11, date: "2026-11-26", topic: "Reframing the Idealism Debate II: Buddhist Illusionism", now: false}
+  - {week: 12, date: "2026-12-03", topic: "Yogācāra in Modernity: Humanistic Buddhism", now: false}
+  - {week: 13, date: "2026-12-10", topic: "Yogācāra in Modernity: Gendering Buddhist Modernism", now: true}
+context: "Weeks 12 and 13 are the modernity weeks. Week 12 asked whether Yogācāra's mind-only and emptiness can ground a this-worldly ethics. Week 13 asks the same of gender: the Abhidharma and Yogācāra analyses of mind and body decide whether gender is a natural fact or something made. Ngaserin reads the Abhidharma debate (Vaibhāṣika against Vasubandhu), and Li takes Yogācāra as a resource against sexism, which also links back to week 5's Yogācāra refutation of early realism."
+brief:
+  key_questions:
+    - "Is gender, for the Vaibhāṣika, a material fact built into the body's atoms?"
+    - "How does Vasubandhu separate sex (a material indriya) from gender-as-behaviour (a matter of consciousness), and does that distinction hold?"
+    - "Why does Li think Sarvāstivāda realism is itself gendered?"
+    - "Can Yogācāra's seeds, ālaya and three natures dissolve the mind/body, sex/gender and self/other lines that sexism relies on?"
+  key_concepts:
+    - {term: "Indriya (faculty)", def: "In the suttas and Abhidharma an indriya is a faculty that is 'most powerful over' something; the male and female indriyas are among the 22.", who: "Ngaserin (2023), ch. 3"}
+    - {term: "Ādhipatya (predominance)", def: "Power over a domain. For the Vaibhāṣika the gender indriyas have power over shape, voice and behaviour; for Vasubandhu it is passive non-obstruction (a kāraṇa condition).", who: "Ngaserin (2023), ch. 3"}
+    - {term: "Sabhāgatā (homogeneity)", def: "A Vaibhāṣika force that keeps beings of a kind alike; Vasubandhu rejects it, and with it any natural aggregation of atoms into gendered bodies.", who: "Ngaserin (2023), ch. 3"}
+    - {term: "Ālaya and seeds", def: "In Yogācāra, the storehouse consciousness bears the seeds that give rise to experience, including gendered bodies and desires, so that gender is made rather than given.", who: "Li (2021)"}
+    - {term: "Three natures", def: "Parikalpita (imagined), paratantra (dependent) and pariniṣpanna (perfected): Li reads gender as imagined onto dependently arisen processes.", who: "Li (2021)"}
+    - {term: "Zengshangyuan (upheaving condition)", def: "Kuiji's term for a condition that works by strengthening a seed's development; Li uses it to explain how collective karma sustains heterosexist worlds.", who: "Li (2021), on Kuiji"}
+  takeaways:
+    - "Ngaserin: the Vaibhāṣika, following the Mahāvibhāṣā, place the gender indriyas under the touch indriya and give them power over shape, voice and behaviour, which makes gender essentialist. Vasubandhu rejects this, limits the material indriyas to sex and gives behaviour to consciousness; Ngaserin reads this as a sex/gender distinction that rests on a dualism of atoms and mental dharmas."
+    - "Li: Sarvāstivāda realism is itself gendered, with the female form seen as less meritorious and an obstacle to nirvāṇa. Yogācāra problematizes mind/body, sex/gender and self/other through seeds, ālaya and collective consciousness, and so erodes sexism at its roots."
+    - "Together: Ngaserin asks whether Vasubandhu's dualism keeps an essentialist residue; Li's Yogācāra offers a way past the dualism itself."
+  cases:
+    - {name: "Atoms 'like a drum shell' and 'like a thumb'", reading: "Ngaserin (2023), pp. 128–129", detail: "On AKBh I.43cd, the Vaibhāṣika picture the atoms of the sex indriyas as arranged in the shape of a body part, a view Vasubandhu contests."}
+    - {name: "Intersex (ubhayavyañjana)", reading: "Ngaserin (2023)", detail: "Vasubandhu acknowledges beings with both sets of sex characteristics, a test for any account that ties gender to a single material indriya."}
+    - {name: "Kuiji's gamete and intermediate-existence account", reading: "Li (2021)", detail: "Kuiji's commentary on the Yogācārabhūmi discusses the intermediate existence, parental sexual behaviour and a misconception about gametes in the making of a gendered body."}
+    - {name: "Śrīmālā as the 'true woman'", reading: "Li (2021)", detail: "In Kuiji's commentary on the Śrīmālā Sūtra, Śrīmālā serves as Li's worked case of a woman who is a bodhisattva and not an obstacle to awakening."}
+  readings:
+    - {author: "Ngaserin", year: 2023, title: "Two Abhidharma accounts of the metaphysics of gender (dissertation ch. 3)", pages: "95–145", one_line: "Reconstructs the Vaibhāṣika and Vasubandhu positions on the gender indriyas and argues the latter separates sex from gender."}
+    - {author: "Li", year: 2021, title: "Eroding sexism: a Yogācāra dialectics of gender", pages: "", one_line: "Argues that Yogācāra metaphysics of seeds, ālaya and the three natures undoes the mind/body, sex/gender and self/other distinctions behind sexism."}
+quiz:
+  - type: mc
+    q: "In Ngaserin's account, where do the Vaibhāṣika locate the gender indriyas?"
+    options: ["Under the touch indriya", "In the mind-faculty (manas)", "In the ālaya", "Outside the 22 indriyas"]
+    answer: 0
+    why: "The gender indriyas are treated as material and subsumed under the touch indriya."
+  - type: mc
+    q: "How does Vasubandhu understand ādhipatya (predominance) of the gender indriyas?"
+    options: ["As passive non-obstruction", "As active control of behaviour", "As the cause of the atoms' shape", "As a form of sabhāgatā"]
+    answer: 0
+    why: "For Vasubandhu ādhipatya is a kāraṇa condition that does not obstruct; he rejects the Vaibhāṣika view that the indriyas actively govern shape, voice and behaviour."
+  - type: mc
+    q: "What does Li say about Sarvāstivāda realism?"
+    options: ["It is itself gendered", "It is gender-neutral", "It is the source of the three natures", "It denies rebirth"]
+    answer: 0
+    why: "Li argues that it treats female form as less meritorious and an obstacle to nirvāṇa."
+  - type: mc
+    q: "Which figure does Li use as a worked case of a 'true woman' in Kuiji's commentary?"
+    options: ["Śrīmālā", "Devī", "Śāriputra", "Dharmatrāta"]
+    answer: 0
+    why: "Śrīmālā, in Kuiji's commentary on the Śrīmālā Sūtra."
+  - type: short
+    q: "Explain the sex/gender distinction Ngaserin finds in Vasubandhu, and the dualism it rests on."
+    model: "Vasubandhu limits the material indriyas to sex (form, voice, gait, sexual sensation) and assigns behaviour and gendered self-making to consciousness. This rests on a dualism between material atoms and mental dharmas, which Ngaserin treats as a trajectory from mental to material to mental."
+  - type: short
+    q: "Does Li's Yogācāra answer Ngaserin's worry about essentialism? Argue one way."
+    model: "Yes: by making bodies, desires and gender products of seeds and collective consciousness, and reading gender as imagined (parikalpita), Yogācāra removes the fixed material base. Against this, one can ask whether the ālaya and seed theory simply relocate a determining base into consciousness."
